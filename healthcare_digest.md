@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-11-29
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Multipronged HIV Program Rapidly Returned Dropouts to Treatment](https://www.medpagetoday.com/spotlight/idweek-hiv/124012)** _(Sun, 29 Nov 2026 08:00:00 -0500)_
+- **[Flu Vaccines After a Heart Attack; Pain Across Decades and the Globe](https://www.medpagetoday.com/podcasts/healthwatch/124065)** _(Sat, 28 Nov 2026 14:00:00 -0500)_
+- **[Scientists Fighting for Halted Funds Also Need to Regain Trust of Black Communities](https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124016)** _(Sat, 28 Nov 2026 10:00:00 -0500)_
+- **[Live Webinar Dec. 1: The Debate Over Universal Lipoprotein(a) Screening](https://www.medpagetoday.com/cardiology/generalcardiology/124050)** _(Sat, 28 Nov 2026 08:00:00 -0500)_
+- **[Tobacco for Cancer Therapy? Panel Backs HPV Test Over Pap; Too Few Cancer Surgeons](https://www.medpagetoday.com/hematologyoncology/lungcancer/124066)** _(Fri, 27 Nov 2026 15:00:00 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Pennsylvania Races to Stem Measles Outbreak as Amish Wedding Season Draws Crowds - WSJ](https://news.google.com/rss/articles/CBMitwFBVV95cUxOM2MtOVVfTzdhZmJEcVhnalp2NndsOFQya3ZobTFEN2RIcVVjbGpoWE52MXpIMVlTdXNqaHh2TVVvTkZnOFlPUDJjNVg5c3A4a2xBRlh0WDZacm5fSngtbmM5Vk51cmNGSmx5WHoxZm5ZSzlQZS14YWlJZlRqSTF1aFZ6OENkM3NOeTAyRnliaUx0amJieGdHcWx0Rk90MHhtMC1vMVczVzA0QjBUeENFX1pOdTZuOXM?oc=5)** _(Fri, 27 Nov 2026 01:00:00 GMT)_
+- **[3 memory changes experts warn you should never ignore as you’re aging - The Washington Post](https://news.google.com/rss/articles/CBMiswFBVV95cUxPSzJyNzV4MEdjNkpxbWoxY2VSU3FOMmNCYjB5THppVDFpeFpFNGgtZUtxSDJlUUp4RDJoOENaOC1kMGhlU3AtTnh0WUxpOHNtQXNHckZrMlMydGpSMElGN1J4U3BKdHZ2amQwQ3dxcEVFX1RFeV9OMWc0ckRpYjlDS3dJTHNScGJsSDdsOUJZZ0YtZFhMd0xCVTFGV19jbk0zb2RxOGowbklVcGFYYWZWVE00cw?oc=5)** _(Sat, 28 Nov 2026 20:35:04 GMT)_
+- **[Record Gold Prices Are Fueling Deadly Disease Outbreaks - The New York Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2RnSE9qaTliNWU5ajN6Yk9NTUxZQkxCeWMwNTRaRjkxUkF2RVYtd2wwaktIcEJZdElrVDBlRld4cmk1YkZ5aWo0Sno3ajJDRUhXVFlIaFRudGxSaWNGS2JWM1BLYU1qR1o2MXkxUE1HUXQyOVlBM3h1NElsQm16YzRaLVNubTlhSGNZUHFyY2tMczA3WkoycXF4QXlxMTV6OUdDTEctbw?oc=5)** _(Sun, 29 Nov 2026 10:00:49 GMT)_
+- **[Tracking measles cases in the United States - KSL](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZEo2Rzk1WW9RLUEzZXZwZWFNLVB0RlpOZGNmQkhZWE15UWdYZ240NkxSNS1KWVBmZEF3eV92eUxTa0hQY2V0RXhIXzE1c3ZFSHozdVc5dU9zMjNROEJUT3JjcHdiNGhLVDNhSl8tWHYtSzNMaW1vOGsyTmFGYUI1SWF5QmZqWTg?oc=5)** _(Sat, 28 Nov 2026 23:14:24 GMT)_
+- **[Uganda starts mRNA Ebola vaccine trial in first for Africa - Al Jazeera](https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0wwRDlWSGVDUVNERWhibXE0dTg0M2tCelI1UUNsSk9KRklWbTMzNDF6cUM2OVFtbVZJbGFfOEVoaVIwYUFnenpOdHc1T1Zhdkk0UHh5NGxSbnZVZW5RMVBkWTU0TXRiVDRnUnJGOFFRdlRxem1sQ0liMEpjbnREdkFkS1VjNFRQU1FBTEdDSHlMMTlFS1NrY0pDTGVHMlhhSWfSAacBQVVfeXFMUC1Mc0k3Rks5ck02WU9heFZDSmVzZ1c5X2tOOTJQUjZ1eTViVVdzbDA2VDgxM253akV5dmVaRUMySG14djhDOXFPRGhNSl9COXAzNUE5U3hFMFhGVThweU9wbUpraWc4RjBpcXhHNWpfQzBzRU9SSXgteUpOZlp2VWJwdWlXT0dpaW55WVZNSVFJbTMyWE5rOHBqb3RvOGNyREFSSnN2WG8?oc=5)** _(Sat, 28 Nov 2026 07:30:01 GMT)_
+
+---
+
 ## Digest Date: 2026-11-28
 
 ### Source: MedPageToday.com - medical news for physicians
