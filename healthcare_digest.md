@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-11-30
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Compare GLP-1 Agents: Indications, Formulations, Dosing, and More](https://www.medpagetoday.com/glp-1/glp-1/124074)** _(Mon, 30 Nov 2026 11:33:28 -0500)_
+- **[Big AML News at This Year's ASH Annual Meeting](https://www.medpagetoday.com/conference-insider/ash-aml-cll/124075)** _(Mon, 30 Nov 2026 11:24:39 -0500)_
+- **[Possibility of Delay Adds Confusion to New Medicaid Work Requirements](https://www.medpagetoday.com/publichealthpolicy/medicaid/124073)** _(Mon, 30 Nov 2026 11:00:20 -0500)_
+- **[Princess Kate Takes to the Mountains to Face Mortality in Film About Cancer Recovery](https://www.medpagetoday.com/hematologyoncology/othercancers/124072)** _(Mon, 30 Nov 2026 10:17:57 -0500)_
+- **[6,000 Dead in Outbreak; Thanksgiving Food Poisonings? Beach Boy's Cause of Death](https://www.medpagetoday.com/infectiousdisease/ebola/124071)** _(Mon, 30 Nov 2026 09:21:10 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Vitamin B12 may be far more important for healthy aging than we thought - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE16TXZmSjBtRTBZanlIbXlJaGh2SXI2X012WHY2amM4eXhtLUVsTjdKVWpNSHJRSGU2SmNNcXJEYXduY290STlCWjl6YnpYSTdnZDV2WlhVaXVyalpkdmFHeGlhNXJJdzhhcF9Ncm1qdw?oc=5)** _(Mon, 30 Nov 2026 11:58:23 GMT)_
+- **[Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks - AP News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVXFkWjdUY1ZzTW1kcWh6MFFndTBiR0w5WWFWbm9IVFctcVFXQnVJQVB2Tmxaa0RxWjdFVXllMW1HLS1iVG1KbnNmWXBEcm1yeVhYX01zemJIa2xhWGhoN3laQjAxcmxIM1hMUGFoRG1VZ0hVYlVOenM2TmY4dkN4TzZMUUR3RGdSa3FvbzA5REZONnNqYjdtbXRheDRNdV84VlNmYkFkd1ozWjg?oc=5)** _(Mon, 30 Nov 2026 07:47:00 GMT)_
+- **[Transcript: Former CDC director Mandy Cohen on "Face the Nation with Margaret Brennan," Nov. 29, 2026 - CBS News](https://news.google.com/rss/articles/CBMioAFBVV95cUxNTy13Um0wLUpHTWdMYVFGYVVEaW1rRmFMdDhvTUgwbHJSUktIakJtVnNTQlVhT1ljSThUUlcxT2JPOV9UYUh3aC0tOW9Ld3M1ck1jUDNUSTkzZnVRTFRvUXNiakg1N1R6d0YtS2RpS2ktYUhDQXdBYW1wRFpoSjVJZ1lUb1E1bFVrYndWN2R2TTBtajBQTmg4SUhxUjYtZlox?oc=5)** _(Sun, 29 Nov 2026 17:21:00 GMT)_
+- **[Gold prices are booming. An unexpected health crisis is growing with them - Cleveland.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYXpOeWl0REZaNE92MEpteTZPNU5FWUFsNlNtWDNmZk9TUXFoNnhJNUpoRzNSVVMwY2FOTkRGOE43d21ra2VFY3IzcGxtd0poVjRoclpuaVM0d3BaZGZKd0FiNHZSZ2FkcndvZS1yOHhwM2JKdEdRN291VFJlTVlFRGpQVF9UWkJPclJDaUlDbXVZOC1hYWMzS1lKV09yUUJvWGc4SkJMTzljdUloalRQRVZsZk1yWEHSAcsBQVVfeXFMTWltUTk0WnhYYUVJUC1UN21zZGpzNnFFRHFzcnpBOFVWSkg0OF9VTHZHaEdwOExsSXhZM3FZa1NmVWFEdmVDd0tVOU15aUJXeFMxZ1ZlcXhaTlZqR2Z3eW5uWEFiU3IzTW9pX1kwTFFuMFl5NUk0ZUljTEhwbmVkZGFpbF9MT3ZqaTlRVWhXcUdhR0NzU1RJV01qZDN0a2VYMl84UWZZN2VqSlMyWXVqTEdJTGVpUThuN1VNVGp6WUEzRDVVbVF2SEM0bDQ?oc=5)** _(Mon, 30 Nov 2026 08:00:00 GMT)_
+- **[‘Healthy’ eating hasn’t changed much in 25 years. Here’s why. - The Washington Post](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUFcwTTJzNEtfZDV1MzFqSUNOTXFMajlJcmFGR21SMjVST2Y0MmRnb1hHYlNvZ21sMlAxaEltUXRxTUo5NzZlWV9NaXVCaDlFRFJtaXNpVGYtd1lDLXpjcWNvQmVMYU43QWt5QmdRdjlBWTVCd1Y5ZzFvN0szaF9ZLUdPd2RhX1R4bGxaQmk0bGY2VnNyNEZHODRDc05jei1wSjFXTGluMEU?oc=5)** _(Mon, 30 Nov 2026 17:01:43 GMT)_
+
+---
+
 ## Digest Date: 2026-11-29
 
 ### Source: MedPageToday.com - medical news for physicians
