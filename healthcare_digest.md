@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-02
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[DEA Finalizes Telehealth Prescribing Rule for Controlled Substances](https://www.medpagetoday.com/practicemanagement/telehealth/124098)** _(Tue, 01 Dec 2026 17:39:40 -0500)_
+- **[Hospitalized Women With Electrolyte Disorder May Fare Better Than Men](https://www.medpagetoday.com/nephrology/generalnephrology/124097)** _(Tue, 01 Dec 2026 17:21:05 -0500)_
+- **[Does 'Jump Training' Really Help Prevent Bone Loss in Women?](https://www.medpagetoday.com/popmedicine/cultureclinic/124095)** _(Tue, 01 Dec 2026 15:36:28 -0500)_
+- **[Sogroya Label Expands; New Diabetic Ketoacidosis Algorithm; Brain Stim for Obesity?](https://www.medpagetoday.com/endocrinology/generalendocrinology/124093)** _(Tue, 01 Dec 2026 14:50:51 -0500)_
+- **[Brain Organoids in Space; Parkinson's and Cancer; Gabapentin Test Approved](https://www.medpagetoday.com/neurology/generalneurology/124092)** _(Tue, 01 Dec 2026 14:41:23 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[First newborn dies of congenital measles in the U.S. as cases surge in Wisconsin - NBC News](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdS1Nd3Z3ZW44dW4xMUthQ2NXaFI5LUhTNFgzZURlYlo5ZmNrb0RqOTNqTlBKbGx1VFd3dEgzSjIyWFJfeFdNZHZ0aDFzaVowN3Jkc1lPYUZCVXBkWGpaN0R5azNNVjN0MnlRLVVpNzVzRlRrTzZHRmtKMUR6THV6SlZKem01eTl6YnlfNndZdGpFaXpOempCcGdvdlZQUkxYM3FUVmlkdDRlbVpxUmc?oc=5)** _(Tue, 01 Dec 2026 23:14:26 GMT)_
+- **[A new vaccine being tested in Congo aims to halt the spread of Ebola - AP News](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQzhQOTlZOXl6WFVfSU1ZbVhyUXM0X2JyWVpTSXZ5OVYyNHdkWFFxRTZzRlZiUVNhLXgwU2JHUG1SOEJub1dOZ3JZSmplaWNEbWlEcW1uRFVWbDE2Q2dGTl9JVkt3M0ZVcmM2VXBtY3NuQUVJVmw2Y0lnVDBYNFNCZG5IT0hmUlFzeEJ0N3N3?oc=5)** _(Tue, 01 Dec 2026 21:35:00 GMT)_
+- **[HIV infections rise in several countries as prevention funding falls - Al Jazeera](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDJSWWJXZlZqX05uYU1VVWZiLXdZUnk2WG9ab2FtdWpkTEg1ZUJHRmV6ME5FLVBzVG12bTV1YUVfb0RtOXdrNDNGeVRQNi0wRFJuNU0xaGluWGNUdEJVaGJuLWhGTlNTUlNMQ3I0MEZPRFltQ2pLUmFfRk1iZ1BaYjNWdkxZWnJDUXhLUXI3TWdRTzVmZDVGSjNLSGFIOGdaZlltdzY2d3ZiUno5WUHSAbMBQVVfeXFMTlNuWHhHM2ZObFhIOW1kdkZMZDhDbVRaXzNiR0liMzNGeW16ejZWcERNUUNnSzVvRTc3NFFBNFhhX2hWLS1YeFdRbTVxWGRjNUptbW5GZDdtYUt0MXY3OGFVdXNVYUhwRDNiRGZFd1NkdWI1VlZtdl9fTE1XNTNkUlNWaXRfR3ZHbmQ5RDNGV25kdVRKd3d5R2FVQjR3X0o2eXJOaHpFVDdmb1VrZEZtQllrdXM?oc=5)** _(Tue, 01 Dec 2026 10:21:55 GMT)_
+- **[Born between 1963 and 1989? You may be at greater risk for the world’s ‘most contagious disease’ - New York Post](https://news.google.com/rss/articles/CBMimAFBVV95cUxPSmFwSVRTYVFaV241cm5ENWR3aDIzWk91WDU4YnVxejkydWNSaTVnWG5WSURzaktSZ1J0MHBoTjJQU2FNbzBUY2J1dUxRTWpYU0xrREJXaG4tMF8zQ01hZmxxaDRibWxFMTltZGJGVGtSTWdJOGVUOG50eW1fckJBNV9DWW05SDBJZjVUdmpLYWlkcDFmMG5IQg?oc=5)** _(Tue, 01 Dec 2026 19:03:00 GMT)_
+- **[Breast cancer patients on GLP-1s had lower cancer recurrence, less likely to die from any cause: Study - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTm9BUURiMHFaRF9lMmJZOUhmaklKVS15SUplLU5OVXZhX1p4NlFDR0dmekY2SE5wY0tsOUtvMHMzN1VFUUNsbWdCTnh1MkR1UXVCYkNFNVo0dTFUS3dQU3JCckowR0tIZXZFbVQ5OVFORkhTbmRCTk5pSE1YT25pZjNmMjJ1T05kcWd0WjItSGE0b2R4eHNESjhfZW1raEND0gGmAUFVX3lxTE9qX2dBbFkyazJNeUZ0WGQxT29LT1hSVGEzc0NtS2Y5cXVVZHhUY19Ed3JNMGdmcWpoa0hqOEh1OHVhQlBfSThtd0hyTzlOY0RIMXNjZjBydWhhNVBIajZxc293eWhjOGY5NXdVTVQ4ZjdKM1FYa0g4cmw0Uko1THR5LWdud1lXMmlnVXREX3o1UkVXSUNQRVl3V3Z3aGVBcnVSeTVNbGc?oc=5)** _(Mon, 30 Nov 2026 19:21:15 GMT)_
+
+---
+
 ## Digest Date: 2026-11-30
 
 ### Source: MedPageToday.com - medical news for physicians
