@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-03
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Exercise Intervention Reduced Burden of Non-Permanent Afib](https://www.medpagetoday.com/cardiology/arrhythmias/124114)** _(Wed, 02 Dec 2026 18:30:00 -0500)_
+- **[RFK Jr. Proposes a Definition of Ultraprocessed Food](https://www.medpagetoday.com/washington-watch/washington-watch/124115)** _(Wed, 02 Dec 2026 17:45:03 -0500)_
+- **[Case Study Details Death by Cheesesteak](https://www.medpagetoday.com/casestudies/gastroenterology/124108)** _(Wed, 02 Dec 2026 17:00:00 -0500)_
+- **[This Emergency Doc Is Pioneering 'Direct Acute Care'](https://www.medpagetoday.com/emergencymedicine/emergencymedicine/124113)** _(Wed, 02 Dec 2026 16:29:00 -0500)_
+- **[New Vaccine Being Tested in Congo Aims to Halt Ebola's Spread](https://www.medpagetoday.com/infectiousdisease/ebola/124112)** _(Wed, 02 Dec 2026 16:09:17 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Wisconsin reports first congenital measles death this year - The Hill](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZFZ3MXI2MzRYc016YWM3OXA0bnVIZ0Vjd3pQems1bU4yZGtLeG9tcC1Rb3h6QkcwcUdyem5GOW1XcG5KMDUtUFZLaXg3UC15UjBQQmpJaVo5ZU5CbVAtcWVNbHpkZEZHZGJWS05aSWQzalFBWXRkTWtmTWFsdGFvNmVYWdIBiAFBVV95cUxPdFlIU0tBdmxXV0lteG1wa1Z5R2UwblN6LUJNelBHdFg2SHJ0Z3lBdFhPazF2N1A1VFk4a25uS0p2cjhOdkQyUnNWWkNCRVdqNVFTVVc3OHRDbGlxa1JpNDdzSGxHTC1oYVhHbkFXMnkyRUVlbVVfX1F1cUFOWmVHQ3pNNWM0d1lQ?oc=5)** _(Thu, 03 Dec 2026 00:33:00 GMT)_
+- **[How many Americans have died of measles? CDC and states disagree on the toll - NBC News](https://news.google.com/rss/articles/CBMiogFBVV95cUxObmJpcklpU2liaDJFdjFWRHgxdl9FdHF2M0pVWEdNWEVJR2toVENwWHU3NnBrQzVYeGxLUFc5MC1hVnNiRlRraHZmWVRoeXRZLUl1Nk1sTWFZTUxkRlVUNlpwTzNJN1JjQXg4MDVYWFJPck95YW0tYlE3NkQ0VUNUWWUzLWRTc01uNVgyR0xvRkl5cHo4WTUwS1hhMkh6WXZva0E?oc=5)** _(Wed, 02 Dec 2026 22:56:26 GMT)_
+- **[This new COVID variant is spreading fast. What to know about "Perijove" - Axios](https://news.google.com/rss/articles/CBMieEFVX3lxTE94Z3R2OFpROTNWc1FqRlNubzFCaTZuOG4zRDRoM2NKRXlNTUZYWnc0bFV1d3BuTkpfWGZsQmg4WFZQcDVVSjZwUHZOZFQ3VXI5MmgxZS1VMTQya2xWcXdONnctSDZ5NTU5bnNoOVJoRU5GQ0drajBycQ?oc=5)** _(Wed, 02 Dec 2026 22:24:06 GMT)_
+- **[Taking Ozempic after common cancer surgery tied to lower recurrence risk - Fox News](https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3g2X3dsQkc4S3E4V2RocWFyNjh1OEFnV3JpVklmMXJwVkJubW9QS09KdjFYUmFqVS1nWFJDMGdseUd5cWNUenFYMHpXeHAxelZNbjlTSjA5VS15VllfbXFkcnVQLVRuV1BXTEVtbEQtcXNDSl9TbXN1SEFjZnNkTl9uWVM0UHRrZjRWQmNTTjNCNkVWcWxFb0hoVjBXeFV2TkHSAacBQVVfeXFMTXBVTVVmTkF5SDJ6VVpPQlZlQV9XaEJaZlNMb21sWHhpdnoybFpRYnd4VWFTYnVzYW8taUtpZ3VwTWI5ekEwWVlseWFPVlk2WG95ZTBBYlBIU0VxLUR1c2tNOG1GdWRkdHZabzI1aVItVHlnZlUxQWhUSzlxYUVURm5VcXc3VmJMdVd0Z0pfcWlndEk2ZkdocjUwakx3YXhOeDN4RzEyVWs?oc=5)** _(Wed, 02 Dec 2026 21:48:48 GMT)_
+- **[HIV infections rise in several countries as prevention funding falls - Al Jazeera](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZDJSWWJXZlZqX05uYU1VVWZiLXdZUnk2WG9ab2FtdWpkTEg1ZUJHRmV6ME5FLVBzVG12bTV1YUVfb0RtOXdrNDNGeVRQNi0wRFJuNU0xaGluWGNUdEJVaGJuLWhGTlNTUlNMQ3I0MEZPRFltQ2pLUmFfRk1iZ1BaYjNWdkxZWnJDUXhLUXI3TWdRTzVmZDVGSjNLSGFIOGdaZlltdzY2d3ZiUno5WUHSAbMBQVVfeXFMTlNuWHhHM2ZObFhIOW1kdkZMZDhDbVRaXzNiR0liMzNGeW16ejZWcERNUUNnSzVvRTc3NFFBNFhhX2hWLS1YeFdRbTVxWGRjNUptbW5GZDdtYUt0MXY3OGFVdXNVYUhwRDNiRGZFd1NkdWI1VlZtdl9fTE1XNTNkUlNWaXRfR3ZHbmQ5RDNGV25kdVRKd3d5R2FVQjR3X0o2eXJOaHpFVDdmb1VrZEZtQllrdXM?oc=5)** _(Tue, 01 Dec 2026 10:21:55 GMT)_
+
+---
+
 ## Digest Date: 2026-12-02
 
 ### Source: MedPageToday.com - medical news for physicians
