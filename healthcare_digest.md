@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-04
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Medical Groups Push Back as ACGME Weighs Cutting Pain Management Mandate](https://www.medpagetoday.com/neurology/painmanagement/124135)** _(Thu, 03 Dec 2026 17:31:06 -0500)_
+- **[Docfluencers Unite Against Fee Cuts; Pediatrics Wrapped; 'Holiday Heart' PSA](https://www.medpagetoday.com/popmedicine/popmedicine/124134)** _(Thu, 03 Dec 2026 17:23:38 -0500)_
+- **[Is It the Food or How It's Processed? The Debate Over Ultraprocessed Food.](https://www.medpagetoday.com/publichealthpolicy/publichealth/124133)** _(Thu, 03 Dec 2026 17:10:18 -0500)_
+- **[Contrary to Perceptions, E-Cigarettes May Affect Retinal Anatomy](https://www.medpagetoday.com/ophthalmology/generalophthalmology/124132)** _(Thu, 03 Dec 2026 17:05:24 -0500)_
+- **[Oncolytic Virus Reduces Recurrences in Intermediate-Risk Bladder Cancer](https://www.medpagetoday.com/meetingcoverage/suo/124131)** _(Thu, 03 Dec 2026 16:48:11 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[New COVID-19 variant found in Utah; officials urge vaccination - KSL News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQbENoNk5URjNTUHJqRVBlTzA5cDJCUi1KYVRYc25ISjBBWmdjbWFjcU1CY3l4bHV3LTVxSjRNQk0yTi02M0YyWi1IbXhwOGdXLW1ZdUpXV3RobzdSeEFvYXU3UzNSMlpUVm5SR2wzT3JRb3BWWnF4aVlaOGVDWUlkb3F0S01CN0dodTJyajNzVEdaNllCQzB3UHRidkRzQkE?oc=5)** _(Fri, 04 Dec 2026 05:06:00 GMT)_
+- **[CDC director says U.S. may need years to regain measles-elimination status - The Washington Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNFdTTlRjU2pMWlFDeDRPMmRQbFhOT3laZmlNN3lZcDlTc2xkaE9nT1ExT0cyWVRzekVtb3d2OWlrczc2bEZmUVdsVGsyU0xoVDk5QVBSQnlpMV9VdUZuVjV6U3NxM0Q1dWNIajlPMWFwS2FoaGVtZHpFLUdZS2tvbFhjeThvS254cnNQQURFTTE4RXZ3NFBjRmZ0TDNSRF8zNUNuUFFkejdKSHlsUmRKcTBR?oc=5)** _(Fri, 04 Dec 2026 04:01:22 GMT)_
+- **[Wisconsin newborn dies of measles after contracting virus before birth - AccuWeather](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcEFpdjFvZVpCdmZPTW9hMWNSSzQ3cVloSGZxMDc5UkJtUXVCTDRZUGN0WWJEZjF4VktJWFNQb19haEQyY2cxcEZJTFczSVdyWVVpVld6cXFiNVhWTVNpRGZOU0xGaURFZDJkOWI1aF9jak5vT1dMV3J6MkxNb0gwbHhLMWpURFktdk9yOUMwQ1JsYXFmdVJySk5lVTRxNHdxdmkzb1Iya0pfWGZwRk96TkNVREQ1N2FwRUswR0J0aVVVaFU?oc=5)** _(Thu, 03 Dec 2026 19:45:32 GMT)_
+- **[Man dies after eating cheesesteak, deepening mystery of tick-linked allergy - Ars Technica](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcFJqQmZESjJya0tGc1lCOE9FeXdlNmg0QjJmdVpYb2M2NXJDQXcwdDlRbUNHWVFmbzByRFBtVXE1VmU0TGFacWVXaVhERjJvZHlrQWNhbVJKVkJZTjBYbGxZR2Vabl81U3hPRXh6RkVFRTE4cktjbkhCWWtzZkdEVGl3M1NHaHRpT2huMjUtRVpCU1FCUlkxSEZBWFppd1pPOHpqc0xPM3hJVmN5?oc=5)** _(Thu, 03 Dec 2026 22:27:30 GMT)_
+- **[Doctors warn about skin cancer detection app use - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMijwFBVV95cUxPMEJLZTc5RE9fZEVha1JWUGdLTlhKcHgyb0NDRmtreU8yb0wzbnFMMkJqMnBpdWNNZXpPU3ZkcnU3YklUWjhLNnR6bWgtTEJZeFd0bTU2bThRb3NRUWdETEVtVmhHQWFLZmkxZ09IaWxvWjdIaE5SQ25hb2NQTlQzVExEdm1aeDFUZzZtUk9rONIBlAFBVV95cUxPd0FpMWZMLWlsdTJQSFdianlFSFJYcWZmYzRiMjFYeHVjUExRWUhkLVFRYVBucWNDbE9UaUlhdmk5aGR2Z2dlYVM2UTQxVGI2TXhnajFGemRUOV9JclY2NDlmZDgtVzJxM21OYmszNXpWTXVPMnhRZGI3UVdCNmstUWIxZHp4U21SVVdhX1czZGYwWEhR?oc=5)** _(Thu, 03 Dec 2026 20:59:01 GMT)_
+
+---
+
 ## Digest Date: 2026-12-03
 
 ### Source: MedPageToday.com - medical news for physicians
