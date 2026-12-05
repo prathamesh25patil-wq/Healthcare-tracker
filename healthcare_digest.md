@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-05
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Ultrasound Procedure for Prostate Cancer Passes Safety Test Versus Prostatectomy](https://www.medpagetoday.com/meetingcoverage/rsna/124157)** _(Fri, 04 Dec 2026 17:42:16 -0500)_
+- **[Vaccine Policy, TrumpRx, PBMs May Face Congressional Probes in 2027](https://www.medpagetoday.com/washington-watch/washington-watch/124156)** _(Fri, 04 Dec 2026 16:50:21 -0500)_
+- **[Flu Surging Across the U.S., Fueled by Shopping and Holiday Gatherings](https://www.medpagetoday.com/infectiousdisease/uritheflu/124154)** _(Fri, 04 Dec 2026 15:57:00 -0500)_
+- **[CT Scans Up Lung Cancer Survival; Added AI Best for Mammograms; Sibling Cancer Risk](https://www.medpagetoday.com/hematologyoncology/lungcancer/124153)** _(Fri, 04 Dec 2026 15:44:54 -0500)_
+- **[Dementia and Cancer Risk: Study Sheds Light on Puzzling Relationship](https://www.medpagetoday.com/neurology/dementia/124151)** _(Fri, 04 Dec 2026 14:23:37 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Second child in New York State dies from measles outbreak - WSTM](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdE5jdjkxR2JKSkF3NTNBMXQxR1BNdTVzNFkwZUZ2N19DV09tdkM3UXdIZ1pFNG9fdFB2ZzVuX1hlRnlSVmhCcU5PbkNZbzg5VkFRbWdEbnJXS2lnQUM5eXNpWjhxZndkYTViNHZGUTVTNW4tcXZjTGR0WnhBMmFjSEVDeG50aHBDRjBOU3UtRlpVano3U3c?oc=5)** _(Sat, 05 Dec 2026 11:05:58 GMT)_
+- **[What to know about the new covid variant: ‘Perijove’ - TribLIVE.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxQS3lhOWpaNDBtLUFSNWxOaFRGYkJROFlKNTBPMVlXNzUxUnhjenA5N2dwdGlDYW4tZ3NIUC1SeTFEcmhsT1VCcFB0SU1JSEFwSG1YamJFT3JCOUh5N05POU9Nc0ZLajJiMXFQNkdVdmkxSXBha29CdmJ1LVVxcjdhUWZpTnNnWk9GSmJ3OHJCaTVMZWJp?oc=5)** _(Sat, 05 Dec 2026 10:29:54 GMT)_
+- **[Will the spread of measles in the US get worse before it gets better? - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMif0FVX3lxTE9ORW0xazZrcFBTRmktS1pMTi1uVEtnZ1g2UC1SdHd1QVlLQ3FNSW1YRW41SmN3QkdUWGhCT1Frbk5hQnFWMmhpS2lhZkxMODhTLWVHTFMxZ3dLWmg1WFp4YXMtZThFWnJBdktQRTFSa0huODNNbHR6dUFGTmhTLWvSAYQBQVVfeXFMUGlWdGFHN3JYWWJGSWNia0VkOW1WXzRzeU9ZdUItUHRwYVZXcG1WTnA0Z19SQU55NjJZVUhaRnprcWVEMkRDRmJqeUxBODJuV3VZNW4tcGdWdWtCQXBMS0FXYy15NEpPOFVDcm5QdWE0Mm1IVGpTQkVvNHBlbXEwQjliLUlM?oc=5)** _(Fri, 04 Dec 2026 10:16:46 GMT)_
+- **[Flu cases surge across the U.S., fueled by holiday gatherings and shopping - PBS](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUGp4N1Z3OTYxQi1wVHppWkV6NUxSd2xBeE00YThfbGx4VzNHSW5fQnNPejhWek1JTVNYVWItLTUtN0hHWW1EbHZ1aElpZXRGc1kzLXYxS0x0Mk40ZFZmeWc4WTRiYzducFA0TDV3LU8wMm1yTjF2NU5rbnhTT3ppUDJCTEVVRnJ0c3FIcjJMNkhWc2NBRzVzVm4xS19MYjBVU0xKQWNiMWplRm82?oc=5)** _(Fri, 04 Dec 2026 23:45:17 GMT)_
+- **[As measles surges, doctors in 'new territory' with newborn infections - USA Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxOak54eUJBZWJkM1p4Qmdja1RUbERvT2IwRHBlRU5BbURKaVZ5VDBRV3B2OHprNFdCZ29jZHZzYlItdmN6ZWozazBtZzhDNG8wZThGZTNRR21KSy1zdHYwbHZ6YWs5NGw3RDZYeHQtdVBsNnlKNTRkM2NhNDJyTWtpSzZpSUFodkY2bTJWWFYwWk0xOWNpR1prbC01T0JLZ093bnJHYUpHRFJia2UyNWdva25NTQ?oc=5)** _(Thu, 03 Dec 2026 21:54:00 GMT)_
+
+---
+
 ## Digest Date: 2026-12-04
 
 ### Source: MedPageToday.com - medical news for physicians
