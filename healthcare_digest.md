@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-06
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Tracking Measles Virus Evolution and Transmission; Social Trust and Life Expectancy](https://www.medpagetoday.com/podcasts/healthwatch/124148)** _(Sat, 05 Dec 2026 14:00:00 -0500)_
+- **[Medical Educators Want Students to Memorize Less. Will Exams Let Them?](https://www.medpagetoday.com/opinion/second-opinions/124141)** _(Sat, 05 Dec 2026 12:00:00 -0500)_
+- **[What a Transgender Athlete Ban Requiring Girls to Show Medical Proof of Sex May Mean](https://www.medpagetoday.com/pediatrics/generalpediatrics/124146)** _(Sat, 05 Dec 2026 10:00:00 -0500)_
+- **[Ultrasound Procedure for Prostate Cancer Passes Safety Test Versus Prostatectomy](https://www.medpagetoday.com/meetingcoverage/rsna/124157)** _(Fri, 04 Dec 2026 17:42:16 -0500)_
+- **[Vaccine Policy, TrumpRx, PBMs May Face Congressional Probes in 2027](https://www.medpagetoday.com/washington-watch/washington-watch/124156)** _(Fri, 04 Dec 2026 16:50:21 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[CDC issues measles alert as US outbreak nears 7,000 cases - USA Today](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUzVQMmhubXByMHREaWZ6dWJpbUpOMG5Zd3BJX2hRWkMyM2ZYSFVNN2tleUU3Nkh1cXJBSDllMGlSaXd0WjZWaWxLUm1GdHpYZXZsaGRER3ZITFNhZ0JhNWFoRDJVRmVZbVNwMzJHWFFfdUdSdS1nZllycGZqQWlUbDZNT1huSlRFd1pzZEFmRWt6SUdQNnFRaG9MRnZ2UU1qZkZqekZZWm84VXFqVDlR?oc=5)** _(Sun, 06 Dec 2026 01:58:00 GMT)_
+- **[Prevent blood sugar spikes and high cholesterol with heart-healthiest breakfast picks from cardiologists - Fox News](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ0o0N2M2bVZybW1KRm1CZEdYZDN0Q1JSaTh3dUcxdFJmNFB4Ujk3QUVtWi1aZlFNeFBla1dTNGhFWjdISmNqM1JrWFZ5U1U1aW1RdHB4Q1RlRGRua0dWSHZDT2J3eVZxZ2l6M1hkblItWjg4cDlSaHBId1ZRdXVKUlFKaUs1R3A3U29aS29iaUV5TVJxNlY4S0ZWR1hPZG9VWE9PQk1jcEpXY1BESDRDTjY1bS03YVlNeWdwMjlSUzMwc2N2T21nZW130gHPAUFVX3lxTE04UXdSZ1R5MU52bG5MVWZWTllteGpHdWFIdzdfWWkzemJydElrX0ZLTFpzMkpVX2VOOHZKT1BZVnNJQU9meHpXVm5YdjZ4ZWs4ZHNpNmJpb0x2MUtfQkY5WTNteG8wZkd2RFRQNzJ6cUdkX2kwUHBRa0p2SnJRREFjTTV3ZlpITEdaMzhQX3ZIWFBfU3B5RHN5YXlGN0tPdHdlOWd1ZkdNenFKd0U2RmpNWGEyUk1mblNtVU01ZVU1a3JhbU5uYnZodUtVRXUtTQ?oc=5)** _(Sun, 06 Dec 2026 11:00:04 GMT)_
+- **[Indiana reports state’s first measles-related death amid ongoing outbreak - The Guardian](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFRKUFZlQktld2tCZHVHRHdLUnNRTVpXVGdPTXM1MS12ckxkcGRYVUZrOGNaZHhJRm9FQ0RHczNXRTlEYjg5Z3NHeTFQNnBwZFBOQ0FETGFoYkI3VzBkNS1sdE1lRGRZVndqZ3o5UHpfX2FBMGlDNl9SX0JweEtPMlVrcmNBNHF0U09vcw?oc=5)** _(Sat, 05 Dec 2026 18:58:00 GMT)_
+- **[Anti-aging trend has wealthy elites ‘washing’ their blood, but doctors warn of limits - Fox News](https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHFoRlFkYmFHcmNRMTRuNE5qUlVDd0dMSjl4QW9OdG16cV9oWUhiQVBheG1FTmphaTVRN2l3MGJWSGVNa3V0RVFGZHl1SFlMWFF1aXF6SW1CSy13Y29BMks4TUFVa3ZsSFFvWU53RVJqTHBTSmtfRldtZVJoLThBVWViT0V5OXNwU0k3Mlp3bVZvVlVPaUg0UWYyMXTSAaIBQVVfeXFMTmowNlVUWTJRS0VQQVJyelAyRHlPTFk0elVjZTBTTUNwM0JpUFJwcTR3RWdiVEd2UFJiOHZHTEctbGxLQUFKQ1BWM3V4aGQxUmlBdmNvdzRVWDJKOVBQZEJjdG8wRW9CWHJfd1FNQWlrRzdJV0pQcjJvUllVckdLM2FIeWJ6NDFnaGYzY01lMDJHc3ZyLU1tQjJtcnU1UHRFeVR3?oc=5)** _(Sun, 06 Dec 2026 12:00:01 GMT)_
+- **[Flu is surging across the US, fueled by shopping and holiday gatherings - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMinAFBVV95cUxOMFBTZVlhUHFCRjAyU0hDc0YzY1M5ckctX3lTQ3Z2bktXc3hiU1Fqa1hTbFhhRjFPemlfdjRhZVhfVW9FM3JiY2dxWk5RMldzQU9yMnBkWUI4S18yYm5NbG9YVm5tdzByU3l5dndsbEVyZ2NpX0NBOHl2Ni1zWTFRbE5IenZEUl9qbmlvekg1UGQ2cWVlTS1YMVpmVU7SAaIBQVVfeXFMTXB2SzItTkZ0RGVXaTRkY24wMEdQWGt6YWRNOWVOMENxZEhKTExIYlhsbHRJaFJndUJYN25KNnRQM3kwajZsblhRT216VEdQWi1YblFnOEFfVjl6N1Btd2t2X2hRRmJvXzBzanBSQkdpSjQxWllMM25HWGo0RlU0Z3ZRQmg0cWRrUXpCN2FQc3V2b0NrNWZhMU5ITFlCamtrWjNR?oc=5)** _(Fri, 04 Dec 2026 20:48:51 GMT)_
+
+---
+
 ## Digest Date: 2026-12-05
 
 ### Source: MedPageToday.com - medical news for physicians
