@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-07
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Biomarker Shows Promise in Testicular Germ Cell Tumors](https://www.medpagetoday.com/meetingcoverage/suo/124163)** _(Mon, 07 Dec 2026 11:55:56 -0500)_
+- **[New Option for Lupus Gets FDA's Blessing](https://www.medpagetoday.com/rheumatology/lupus/124162)** _(Mon, 07 Dec 2026 11:25:38 -0500)_
+- **[Parasitic Twin Removed From 10-Year-Old's Abdomen](https://www.medpagetoday.com/casestudies/pediatrics/124161)** _(Mon, 07 Dec 2026 11:10:45 -0500)_
+- **[New Guidelines Will Result in More Americans Being Diagnosed With Iron Deficiency](https://www.medpagetoday.com/primarycare/generalprimarycare/124159)** _(Mon, 07 Dec 2026 10:52:31 -0500)_
+- **[Killer Psychiatrist Executed; Two More Measles Deaths Reported; Cannabis and Cancer](https://www.medpagetoday.com/publichealthpolicy/militarymedicine/124158)** _(Mon, 07 Dec 2026 09:28:19 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Seasonal visitor restriction at Triangle hospitals amid rise in respiratory illness - WRAL](https://news.google.com/rss/articles/CBMimgFBVV95cUxONEN2RlNXQnRoejZoU0ZIU3B4emVsMmxoQ2YyX1p3c01wZC1KLVNHeEhhYzR1LV9YMGVaUXBKSzNZYkNyUm03WFRmbzRRc1NGeDh4VDZTMUs3N25TS0ZmZTRrZUl5eU0welVqZ2F2OFNiTEVod1ZsRzR0d3NIVkx3UDRhanpkY2lOdnFDZmd4UGNwQktnYUNoX0Vn?oc=5)** _(Sun, 06 Dec 2026 15:35:26 GMT)_
+- **[CDC issues measles alert as US outbreak nears 7,000 cases - USA Today](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUzVQMmhubXByMHREaWZ6dWJpbUpOMG5Zd3BJX2hRWkMyM2ZYSFVNN2tleUU3Nkh1cXJBSDllMGlSaXd0WjZWaWxLUm1GdHpYZXZsaGRER3ZITFNhZ0JhNWFoRDJVRmVZbVNwMzJHWFFfdUdSdS1nZllycGZqQWlUbDZNT1huSlRFd1pzZEFmRWt6SUdQNnFRaG9MRnZ2UU1qZkZqekZZWm84VXFqVDlR?oc=5)** _(Sun, 06 Dec 2026 01:58:00 GMT)_
+- **[Indiana reports state’s first measles-related death amid ongoing outbreak - The Guardian](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFRKUFZlQktld2tCZHVHRHdLUnNRTVpXVGdPTXM1MS12ckxkcGRYVUZrOGNaZHhJRm9FQ0RHczNXRTlEYjg5Z3NHeTFQNnBwZFBOQ0FETGFoYkI3VzBkNS1sdE1lRGRZVndqZ3o5UHpfX2FBMGlDNl9SX0JweEtPMlVrcmNBNHF0U09vcw?oc=5)** _(Sat, 05 Dec 2026 18:58:00 GMT)_
+- **[REVEALED: Dow quietly dumped record amount of likely cancer-causing toxin into Mississippi River - floodlightnews.org](https://news.google.com/rss/articles/CBMidkFVX3lxTFBSWXlOU0xlNUxTNG1SQjYxenVmR2dFLUthMGF3dlRYWkNFNW5aTXp4anZMQjhYVUZiTlI0dFNCSFFfeFR3WnRhZDlLRG1GckNGaXZzLXdjTGV1WVVIYnVNRC02RWEwX05QUmNSNU40eFJNNGJncFE?oc=5)** _(Mon, 07 Dec 2026 11:47:19 GMT)_
+- **[Stand up for 2 minutes every hour, practice 'freudenfreude' and pack a go-bag — plus 5 more health tips to help you have a great week - Yahoo Health](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVkpBNVZmZGR3dlQ1UDAxXzc5dUQzbXBDYTN4R1UzalBhNmtQZHE4LS0zM2gzQ25GY0lQR3lSZG1sMmhZZXZwdVdnV25KUUduS3hHQ2JWbXVPeVJ3RXJibUFpSkhSSmtXd2gzVTF3b3hLbXd3MjQ0WHR1cGFvM1NOcUQwNXBUTkM2bWNKdDNyM05Lc3ZmZnhTTWMyT25YcHhvdTFMWEpLZEh2MkRqT3FBYTcwZmVvVUcyS19lTzJsVzBmTVBQeFFoNy1ERTV2blZwM1hkN0ZDYU1wMXNFNmduaGtwdk9tRWFwV1haUnFmSG9oSmoxUm5jVnZHdnhOMkU2WkNOWktsWEM?oc=5)** _(Sun, 06 Dec 2026 10:00:00 GMT)_
+
+---
+
 ## Digest Date: 2026-12-06
 
 ### Source: MedPageToday.com - medical news for physicians
