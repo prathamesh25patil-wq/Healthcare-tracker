@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-08
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Most Bladder-Sparing Options Not Cost-Effective for BCG-Unresponsive Cancer](https://www.medpagetoday.com/meetingcoverage/suo/124184)** _(Tue, 08 Dec 2026 11:34:32 -0500)_
+- **[The Execution of Nidal Hasan: A Psychiatrist's Reflections](https://www.medpagetoday.com/opinion/second-opinions/124183)** _(Tue, 08 Dec 2026 11:29:46 -0500)_
+- **[Early Breast Cancer: What to Watch for at SABCS](https://www.medpagetoday.com/meetingcoverage/sabcsexpertroundtableebrca/124182)** _(Tue, 08 Dec 2026 11:12:17 -0500)_
+- **[Measles Outbreaks Prompt Earlier MMR Vaccination for Some Children](https://www.medpagetoday.com/pediatrics/vaccines/124181)** _(Tue, 08 Dec 2026 11:07:00 -0500)_
+- **[ACA Fraud Scheme Helped Foreign Nationals Buy Ferraris and Racehorses, Vance Says](https://www.medpagetoday.com/washington-watch/washington-watch/124180)** _(Tue, 08 Dec 2026 10:58:02 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Nearly 8% of the world has lower-back pain. Here’s what you can do. - The Washington Post](https://news.google.com/rss/articles/CBMiqgFBVV95cUxON2gtenZpQ190R19UdUNEbnBDSlR2aWVzek1YanAzOWdGNnJVaXN3cGNmWGdmQl9heThZSHpLMUFjWnNuVGlta2JGeEcyc04xZ1V4V1BfRzFtNHhGcUk5QVQ4OGFkb1hqVTBJLWZiU2JBM0xpQlJCSGk1N19Ob1dwdThocGJsUEw5ZG9fYW5zRVg2NjlZX0pfVGVWTVhFUmhTZFh3a2N0WkZndw?oc=5)** _(Tue, 08 Dec 2026 15:52:12 GMT)_
+- **[I lost 105 pounds on a GLP-1. Here's what I wish I knew sooner - USA Today](https://news.google.com/rss/articles/CBMitAFBVV95cUxPRnpMaXFvcVZPQzhuWmZXNzlJa2RWN2Nlb2JkYkFqV0RVNWF3eHE0UUg1TXRpZGxIV1RIUGNuYkVQeTlxcEwtbmNTQzdjTW5lelZEYlZNRW9uaVlQaWhqdDRxc0lPNXFPTHpVNi03dmYyMzNPQ3ViRDNGX0JvX2R4NlJ0akNyVjNMYVV2UGhvRHB1NGZQYlVhdGtDWlJaV3JHdlpJR2dVeUN3R0VzZ29yMGprQ2w?oc=5)** _(Tue, 08 Dec 2026 11:32:00 GMT)_
+- **[Disease Experts Approve National Criteria for Measles Deaths - The New York Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxNSFpkdVdvQVJPZkl4eVZ4RlNlVUlHRzZWS3VpV2xuSXVKbW50WUpjOFBwY2Z2Y3RleEk5NzFNanEtSndOcEY2VFhPQjB0WTRZU2J5Y3U4WTRnaHdzMWtFbzlLVDc3cTJZU1NwZDFsTE9yN1IyZGhINkhHOXRyQzNudllGZkpiaHplSTBzaw?oc=5)** _(Tue, 08 Dec 2026 14:27:50 GMT)_
+- **[New Perijove COVID-19 variant spreading just before the holidays. Here are the symptoms - KSNB](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFdzOGxlOVdjWWt0SDJDaUZvYjJuMlQ4c3NfVWFKRjk5TXBrNmViSE5WYkZTTUNDY1FRN0dRdXcteVZJWnd5NFc2dFBUb21kVUFXcVBILUZNNXRxWGdvVFY1RlhDZFA3amhTWDlockc4cVNwNy1DcTdzX2wyTnlCN2JQS0swUFZTdVc3dXpudXhSb0thS1E0OGpPcl9fN21hSHU0Y25tUHNvSmhXWHRNV2xKNksyM2Rq0gHMAUFVX3lxTE8yRFhFWmZWdHNIQ0tabmtHWmdBd0liLWR4aTd2Znoyb0ZLTHlxdVg5OXlMTjQ3UEpMYW0zLVBnOUR2Y3RmdUJBMkI1X0NFQjh1dlIzak9IUldmYjFuQ0lmQzBXcWw5NVF3U1hZdHpIVUJJZURCWFU4NzFCVnNORWpEd2E2ZVIwUGMwNlFDa29NRThzUWllRTd4cG5hblBqWjhJRDdqVjc4OHVyNHZESUhTQnV3Tk83ZE4wd3VGZnlhWm94SUp6V1hBX3MyVA?oc=5)** _(Tue, 08 Dec 2026 12:53:00 GMT)_
+- **[Six governors: ‘The federal government has abdicated its responsibility’ on measles - STAT](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZEp1akxfMjMteHR6TTR6cDJ2dXc0SWpfMWtHXzloWWVQaWVRSEdZbElkanRqbmk4MWl0VEdOd0NTTmRsQ1l6YWRpRkZCNGhfdko5REoySWhTU3Rpb2JVbUZkNHMtN1JVY0dKSjZNaVV6Vm9LRVJtWVNCMnhCVmZTSnFJRkdUdGYtRS1uelp3ejVDNEtpb3E4Q3FDSjhPN0hBbjJubW9NY2gxeVBwY3RlN2hManhaelVBeHNTUWZmNk5pU0Y0aXpOaEcyRQ?oc=5)** _(Mon, 07 Dec 2026 09:34:58 GMT)_
+
+---
+
 ## Digest Date: 2026-12-07
 
 ### Source: MedPageToday.com - medical news for physicians
