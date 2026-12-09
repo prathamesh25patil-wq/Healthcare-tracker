@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-09
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Where Might Bezuclastinib Fit in Mastocytosis Treatment?](https://www.medpagetoday.com/meetingcoverage/acaaivideopearls/124204)** _(Wed, 09 Dec 2026 13:06:52 -0500)_
+- **[Are 3-Year Med School Grads Ready for Residency?](https://www.medpagetoday.com/hospitalbasedmedicine/graduatemedicaleducation/124203)** _(Wed, 09 Dec 2026 12:58:12 -0500)_
+- **[As Measles Spreads, AAP Advises Vaccinating More Babies Early](https://www.medpagetoday.com/pediatrics/preventivecare/124202)** _(Wed, 09 Dec 2026 12:31:27 -0500)_
+- **[The Trouble With Hollywood's Wellness Drip Fixation](https://www.medpagetoday.com/popmedicine/popmedicine/124201)** _(Wed, 09 Dec 2026 12:27:13 -0500)_
+- **[If I Had a Magic Wand for Global Health](https://www.medpagetoday.com/opinion/parasites-and-plagues/124200)** _(Wed, 09 Dec 2026 12:15:24 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Babies traveling in U.S. may need early measles shots, doctors say - The Washington Post](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMy1JS01JLXU3R0tSS2lzWDhReklJWjcwV1Z0VE9JT3dmY3hsT2FRTmJxbWh6MkdFS1p1SVFGQlRTLVpsaS1rNEwydzExbmtVVDlXVzl0Vjd0RzV4OU9xX1QyM0l0MlBRT3o4Mm5Ob285SWM2eThSWFNmNGNRTDJvYlE5TXBqZHZqUzN0Wld0ZjRETmh4a3Vqak5iUDJUd2ZEVlVfdm5RVG1DTWtBTGZz?oc=5)** _(Wed, 09 Dec 2026 19:12:02 GMT)_
+- **[Almost one in 10 people affected by lower back pain, global study shows - The Guardian](https://news.google.com/rss/articles/CBMiowFBVV95cUxOdUYzNUQweTlsTm9xZWVGSHI0MTJPYzBZaGtUNnRlX1BFM3EzLU5JVTJpRXRVdFFITnJmeEhLQzIxQnlvMjNQd2NYd1h4eEk4Nk90eE9GNmdGalJYb3MtTDdGWVZ2YzZMRDZuYUdGb0ZEZTJEZ2lqZ2R6VEgxaE5taGVEODBVYlFsNlM4REFLQUZyc19ZVEh0NG9KUWpHU21wUXBr?oc=5)** _(Tue, 08 Dec 2026 02:31:00 GMT)_
+- **[Is there a mystery virus going around? - NewsNation](https://news.google.com/rss/articles/CBMickFVX3lxTE9rMG04WFF6OV9CR1NqemJabW9LXzVibHNOUDZjaC1wcFpWQjJyWUp0N0pxOHp2SHpDbmFUYVFqWTVkTUx3LVlHc2dKTWUyOFc3WWljV0gtVXhGNWlBZUNrQmc4dWhyUkNyaEY4SnZoNWNkQdIBd0FVX3lxTE5lTUJrR2poS2xqQXQtRFFJcUI4ZUtwUVZ6a3FDb2ZBSmJhU1ZJQktTc01hMXJUZlRrZUZtZGRURlN6cWpVZGt6T2VGUFJvSVlISkQxVWlxWGpuZ0JxTzVRMURGcXF5SmZVZkJqM2tKeEJEck0wT1Rn?oc=5)** _(Wed, 09 Dec 2026 16:50:09 GMT)_
+- **[COVID surging across U.S.: What to know about new ‘perijove’ variant - The Seattle Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTlRDTVE3c01zblhzN3ZYV1UzRE82cHlQb1lUN2tnQlMyMnBQSDMzRjk3eldtcUUtTkRfQXhEbWNUUkV2dm5qQnZRWjEtZFZKbmh0dGh0ZGxkQUVNbW83SmtZTk1jR29VNVpuUlRtb3dKdU5SWGRERURxNFU4UTdYY3JKVkYwanA0aERCY3l1VlZ1WTdYMUFrOWYzV2QwUEQ2bTdueUVJR1dNVms?oc=5)** _(Wed, 09 Dec 2026 13:40:12 GMT)_
+- **[RFK Jr. says US ‘committed to regaining measles elimination status’ - The Hill](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVg2S01oZlI3UEI0X3BwbG9zYjRteGxGLTdqSURxOW1RdENNRmlsVE5LUUNtVnBtYVVIX3ZCQlhPTUdrNWV2SXd6WDBKRFhkY2E3dkRnbFhQZEFKOXJIV0drcVhGTGxnd0d2MEZUMnZzSlMwcHVWWG82c2Q0Rll0cmdGdU5UbHlQN3hUcdIBkgFBVV95cUxOQ21LeDFuOG9XcW52NDZYcVBOY3VMaXo3Y1NsM1VfalZWM2lYblBLcURkWTExdGZyTTFrdlBNMkVKUm0wb2pLZXZaUURDdEsyUndUb3RpM01lQVdqdXpoV0pmLWMzc01pX0RXN2Z1b0VOQUdyOHEzY2lSS3pYaGtwLVA0TF9mRDQyS3NKck5QdFNFdw?oc=5)** _(Tue, 08 Dec 2026 17:40:00 GMT)_
+
+---
+
 ## Digest Date: 2026-12-08
 
 ### Source: MedPageToday.com - medical news for physicians
