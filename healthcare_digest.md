@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-10
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Even Normoalbuminuria Linked to Worse Outcomes in Chronic Kidney Disease](https://www.medpagetoday.com/nephrology/generalnephrology/124225)** _(Thu, 10 Dec 2026 16:00:45 -0500)_
+- **[Mystery Respiratory Illness? MD on Mindy Kaling's GLP-1 Reveal; Light Show in the OR](https://www.medpagetoday.com/popmedicine/popmedicine/124223)** _(Thu, 10 Dec 2026 15:04:17 -0500)_
+- **[Monitoring Treatment Response and Progression in Advanced Prostate Cancer](https://www.medpagetoday.com/beyond-diagnosis/mcspc/124222)** _(Thu, 10 Dec 2026 14:27:47 -0500)_
+- **[Lifestyle Rules in Baby's First Cardiovascular Disease Prevention Guideline](https://www.medpagetoday.com/cardiology/prevention/124219)** _(Thu, 10 Dec 2026 14:00:00 -0500)_
+- **[Potentially Practice-Changing Results in Early Breast Cancer](https://www.medpagetoday.com/meetingcoverage/sabcs/124221)** _(Thu, 10 Dec 2026 13:56:45 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[US pediatricians urge early measles vaccination for more infants amid widespread outbreaks - Reuters](https://news.google.com/rss/articles/CBMizgFBVV95cUxOeF93a1hkdHBmbW9ScGZQZm1ZVmxpMDBJR0lMSTAyOUE4UG1SczZ6N09tWGRWYUlVU2o0ZG9fckRSOExVSjh4VjBHbXBXYVNYWm9wekZXY20xMUVUaTBJN2ZsMzdLM053VVpSQjc4WEh1a0FldW1uSlRYVDUybEVINjQxNUZrdEg4MncyS3ZXdFNjdGt1NEVCMVQ0cjFnaVdjOXZwNV9xVGtySl8xdFduTThOb2tpejViV0lIcVdNSkRQdjhBQnN5Mk5oNWRIQQ?oc=5)** _(Thu, 10 Dec 2026 11:53:10 GMT)_
+- **[Can Parkinson’s Be Stopped When It First Starts? - The New York Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNHZMTFpHbWhyRlh6enVpSGxEZ2dLUTJXVGhVX2xPM0Y4ajBtVHJEcXFZUjlBVlJNdmRZc3ZueDBsVnRtekZwd3NVWDhuUzZ6UGZDdWdBZFVMU2JrSU5rUEFBVW1NN05kaTZxV1kyaDFyY18xOVhqalpXR2owakJKdlQwSzczVzZlLUpiWnp2T1BxbjZMYTFj?oc=5)** _(Thu, 10 Dec 2026 15:27:41 GMT)_
+- **[Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say - The New York Times](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHpMYkhfRnV1RE5jT1phcTBHQnhSMzdXZ2N4QkVaY0RFMzVTOExQc1RyaHZGTE1VVTdyZkZibXFjQzlDc2JTVHZuRTZzU01GbzVhbmp3ZHQwRmQ0ZkdUNl80MDVJam1na1UxT3pJNngtTUZQR3BKNEk1MldiaWJJSS1pRWlvQzliaGduOG9R?oc=5)** _(Thu, 10 Dec 2026 19:53:20 GMT)_
+- **[St. Paul school officials report measles infection within district - Star Tribune](https://news.google.com/rss/articles/CBMitwFBVV95cUxQdzVrTWthdjlHNWZnLXVsczJGTnltVmw3dEplaGZ3MVVvd2tKQUZwdlNPVmp4c19IaVF5eGsyS0pkZ25qZ2RnUTlvazVtc0dheGpwUHk1R0lLUm1CS2NvMk1SMm5TUjExOTdvb19IaVE2bWJsNlM1R2JOb3IwajVOTjY0VVAwc0xjSXhONy1LVkF3TlZQUnBWMTBYc3RlVm1PY3AwUjllY09TM2hiUHIyWHY1dHJwRkU?oc=5)** _(Thu, 10 Dec 2026 14:19:23 GMT)_
+- **[What to know about the new fast-spreading COVID variant — and how to stay safe during the holidays - The Boston Globe](https://news.google.com/rss/articles/CBMifkFVX3lxTE5TQmRvcGVGWlh2Ulc0am9JSWQ0SGJnM0lVekVCX0JvMzVsLU5WdC1Pb1VDN21HYmpiek9JM1FZMm5nd3JWZEdpQTJTVTg0ZWNudGJjNkNsNEd5MXpYY1pBNDNZZmtFNllWU0Z5LU85VnRWeFJiQW5kSnFTSTE1UQ?oc=5)** _(Thu, 10 Dec 2026 17:39:57 GMT)_
+
+---
+
 ## Digest Date: 2026-12-09
 
 ### Source: MedPageToday.com - medical news for physicians
