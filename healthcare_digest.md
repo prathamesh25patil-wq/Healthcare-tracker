@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-11
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Orforglipron Picks Up Approval for Type 2 Diabetes](https://www.medpagetoday.com/endocrinology/diabetes/124253)** _(Fri, 11 Dec 2026 17:03:17 -0500)_
+- **[Study Questions Neoadjuvant T-DXd Alone in Early HER2-Positive Breast Cancer](https://www.medpagetoday.com/meetingcoverage/sabcs/124252)** _(Fri, 11 Dec 2026 17:01:46 -0500)_
+- **[CDC Ends Controversial Measles Death Policy, Count Now Shows 17](https://www.medpagetoday.com/publichealthpolicy/publichealth/124251)** _(Fri, 11 Dec 2026 16:45:25 -0500)_
+- **[What's the Latest COVID Variant Called?](https://www.medpagetoday.com/quizzes/news-quiz/124248)** _(Fri, 11 Dec 2026 15:51:02 -0500)_
+- **[Study Backs Therapy Cessation in Advanced HER2-Positive Breast Cancer](https://www.medpagetoday.com/meetingcoverage/sabcs/124247)** _(Fri, 11 Dec 2026 15:30:46 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[CDC finally reports all measles deaths after RFK Jr. deleted some from data - Ars Technica](https://news.google.com/rss/articles/CBMitAFBVV95cUxObzlGVkNzMzZpVmpNMmNLWUFnQm10R1hBaEVJbGYxbGszdTk5Yld2UnVZbHVpcGtjMDhIREhGYi1nWWZlTWxLek9TZHJOQnpiVkN4VlNZN085UEp3c3JWbEF5QUVVa3pVemdSNmhIRkdZVkFhTHpmdE40VllJNExqQVh3cGIzSlVXY2IwTmVlNXN4X0Q0d01fUDZtS1JQcWJEUnVvUVY1TGZJQ3hiR21nQ3Rwbjc?oc=5)** _(Fri, 11 Dec 2026 19:49:32 GMT)_
+- **[Measles cases surpass 7,000 in the US with infections confirmed in 45 states: CDC - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUk5wZ3g3YkdZNW0zZzVBSU1vMXBBWGFmYWxrd0hXSWxzVzg0TkdQbEVWb2otbXBpc25iTExxeVhBSEpVamtPRXc3MHRtNXBCZ1pMMVNGZk42bGZjY0ROcDFGbDJjaVRPelN4WFl4dUM4SXZzMlFGWkxGTWpPSWxSd0YyVmZQcUVLX3plOTQ3WFlCa1NHcDVIdmhLdzZvbzZq0gGmAUFVX3lxTE5YcFZMeDZ1TkdveVZnTk4tdTJIU0JlY1p1SlRHdERZZTZQLXlPUzkwUExMZkp5N0V4M2JNY0pJU1AwbHM3MHEtdVIyUU9ubDR0UDJXYmY1aEdxRGcwWjlFNVRYWGRmblhkT0VoUk9mZWJSNWxpdEo1Q05GaExzcnJVWFkyY0duSlBBN2pCTDdaemN6bGZ1bUhvNzNkYTRCQU1HaDRIQ0E?oc=5)** _(Fri, 11 Dec 2026 20:18:01 GMT)_
+- **[Pediatricians' Group Updates Measles Vaccination Advice - Newser](https://news.google.com/rss/articles/CBMimwFBVV95cUxQU3h4YThzbmwwRUhJUWprbWcyU0JZR1VMcUNGclg4MHA5allZV1ZBVGJ6NG92dERKN3NnS1FiRDdNZ1g5S0tpOW56bFktN2VoYjh0NXpzNk5QQ0ptc3NBTUpPTGZacUJZWHB2RTlkQ0tiMWlVZ1dQSkw1VkdGOEpZbVNTMjU5MFFLUXJvbHpBbGN4Vi10TjhyRFdmUQ?oc=5)** _(Thu, 10 Dec 2026 17:56:00 GMT)_
+- **[New Study Offers Hope Some Metastatic Breast Cancer Patients Can Stop Treatment - The New York Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWmdxY0ZscHptR3ZiSHh6RHFfcmFmZUlLXzBHbXh4a0YtbzhXbVpadHRsdWpsMjJfYVpJTW1zZExHNGNtc05oVWlkQm1jSEJ3OFJsTVNwNEs3YmhTTmFqVklYYlVrelBudkhOYUtoZ0tVQmktWFNUSWVwemxNbEdXTngtbGVrV2tSdkRjTA?oc=5)** _(Fri, 11 Dec 2026 13:15:05 GMT)_
+- **[2026 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease - professional.heart.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxPX0lYQXV3WUkyZnBhemp6MGZiYzhiYVJMVm1GbWlTSkl0WExtaHl1cjlLSnZlZ2VMMnRmOW10TUUwb2dnaktSeTFDT3ZnX2R3NHFxcmxla084MGZZRmtzcHhBREdXSFNVOUIzc0ItUWpoTVBERGtXb0d2djBoSFA5T2VESklzRHpuX3JveVNobk9VSzdJOThwYU12Vm9NbklRNjYyRV8yREJHTXJQc2dyQkpZUQ?oc=5)** _(Thu, 10 Dec 2026 19:23:58 GMT)_
+
+---
+
 ## Digest Date: 2026-12-10
 
 ### Source: MedPageToday.com - medical news for physicians
