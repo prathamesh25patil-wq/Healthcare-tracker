@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-12
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Treatments for Stroke; Cannabis Use and Falls; Earlier Use of HPV Vaccine](https://www.medpagetoday.com/podcasts/healthwatch/124250)** _(Sat, 12 Dec 2026 14:00:00 -0500)_
+- **[Fatal Events in Lymphoma Trial Cloud Drug's Future](https://www.medpagetoday.com/meetingcoverage/ashhematology/124255)** _(Sat, 12 Dec 2026 13:57:02 -0500)_
+- **[Who Else Was in the Exam Room?](https://www.medpagetoday.com/opinion/second-opinions/124237)** _(Sat, 12 Dec 2026 12:00:00 -0500)_
+- **[Evidence for Magnesium Supplements' Sleep, Anxiety Claims Doesn't Match the Hype](https://www.medpagetoday.com/primarycare/alternativemedicine/124220)** _(Sat, 12 Dec 2026 10:00:00 -0500)_
+- **[Fixed-Length CLL Combos Go Head-to-Head in Frontline Trial](https://www.medpagetoday.com/meetingcoverage/ashhematology/124249)** _(Sat, 12 Dec 2026 08:00:00 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Shapiro jabs at CDC, Kennedy on acknowledgement of measles deaths - The Hill](https://news.google.com/rss/articles/CBMijgFBVV95cUxPYXR2OU9oOVVCbzFQTHdDY1Fma2g4aXoxcWhUMVg1VW9TeS1IZ0xYdlIweVBrUXhMZEpBTVdmY1ZpRWVZVGdXRmpzX0Z2OXAxRG4yQzJNZ2tpNTlPVkNtRVQyZE9pMGVmZzJnQzBTZ184MDRRcXZEdXIzaFpPSi15UFNSMmFnemJGR1hjZFNn0gGTAUFVX3lxTE1nWEU3ams1YWJRY3BwbmlxUFRLdTBKZzg4bzF3SmhmalpJdzl6VjNnMzE3ZnZZX2xCckpJaVp2M1ZzWEQ1ZWN6V09taWhRNTUwNWZabmNMRWhOLTltTGNOSjlWdmhmR01JaUh4eTh0dXZvSllPdl9WcV9TTkVKVWU3Tk8wMGNfOE0zVHVGYTIwT21mUQ?oc=5)** _(Sat, 12 Dec 2026 18:21:00 GMT)_
+- **[Virginia reports highest measles case count since 1980 amid ongoing outbreaks - WTOP News](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ01VbzJpUjdScFBJQ0ZqdUxBeXlZb2hFN242d0RHMFpHVHZaR21ia1pVbV90RUVfVUJoaENsNUtlTU1MQXU0SHhLLTZOWDJTSzVmOE0tMVJ1cDBneUg3M3BiQXBYS1M0LWJidzhVZXl6MWhaY0NGdTcxMF8tWnA4dkVTaHpfZkxKaHE1aEpZQkhtekN5dlF6dHY0WlN4SmlUSWctaXRHYWNQbUx6VXpOZ0tB?oc=5)** _(Sat, 12 Dec 2026 11:39:13 GMT)_
+- **[As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies - The New York Times](https://news.google.com/rss/articles/CBMieEFVX3lxTE5mOU9OeFRoSkZHcXJlelU4a1ZJc0VxZDVsX2dfSjExZUI5MC1VTTE0Y1BlRDVHbW1MV1l4ZzRKZWM0b3RUdkpMWkVMcHVVMXdSRjBYSzh5Q1EwLTNoeGRPVHhYaHhEUFpWWDFyejBMM1VuS2NSa0Jwcg?oc=5)** _(Wed, 09 Dec 2026 16:18:37 GMT)_
+- **[Measles cases surpass 7,000 in the US with infections confirmed in 45 states: CDC - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUk5wZ3g3YkdZNW0zZzVBSU1vMXBBWGFmYWxrd0hXSWxzVzg0TkdQbEVWb2otbXBpc25iTExxeVhBSEpVamtPRXc3MHRtNXBCZ1pMMVNGZk42bGZjY0ROcDFGbDJjaVRPelN4WFl4dUM4SXZzMlFGWkxGTWpPSWxSd0YyVmZQcUVLX3plOTQ3WFlCa1NHcDVIdmhLdzZvbzZq0gGmAUFVX3lxTE5YcFZMeDZ1TkdveVZnTk4tdTJIU0JlY1p1SlRHdERZZTZQLXlPUzkwUExMZkp5N0V4M2JNY0pJU1AwbHM3MHEtdVIyUU9ubDR0UDJXYmY1aEdxRGcwWjlFNVRYWGRmblhkT0VoUk9mZWJSNWxpdEo1Q05GaExzcnJVWFkyY0duSlBBN2pCTDdaemN6bGZ1bUhvNzNkYTRCQU1HaDRIQ0E?oc=5)** _(Fri, 11 Dec 2026 20:18:01 GMT)_
+- **[Florida’s dengue outbreak is waning, but experts worry the disease could be taking root - AP News](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSG1SeHJZbWtpQWFsVWNmTXFNM1M5UndXWlpadGtPTEVHd1VUYlZwTl9ibTdVRHBhV0RWYzNIRV9jTWd1eUxMNVZvSW1lWWZQUTFjek1tSDJ1RC1BOVNkVmd6cEhxV1pBQndCaEh1RmlfYS1DRlltME1MQTk0QW1zODRKSkowVjdYWnRBZXN1bnl0ZUs2SW5hejNJZw?oc=5)** _(Fri, 11 Dec 2026 17:55:00 GMT)_
+
+---
+
 ## Digest Date: 2026-12-11
 
 ### Source: MedPageToday.com - medical news for physicians
