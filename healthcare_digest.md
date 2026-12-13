@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-13
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[The Unspoken Realities of Physician Health Programs](https://www.medpagetoday.com/opinion/second-opinions/124234)** _(Sun, 13 Dec 2026 12:00:00 -0500)_
+- **[12 GOP-Led States Press Ahead With Medicaid Work Rules Despite Option for Delay](https://www.medpagetoday.com/publichealthpolicy/medicaid/124256)** _(Sun, 13 Dec 2026 10:00:00 -0500)_
+- **[Chemo-Free Regimen Touted as 'New Global Standard' in Mantle Cell Lymphoma](https://www.medpagetoday.com/meetingcoverage/ashhematology/124258)** _(Sun, 13 Dec 2026 09:27:27 -0500)_
+- **[Trio of Treatments Offers Hope in Sickle Cell Disease](https://www.medpagetoday.com/meetingcoverage/ashhematology/124257)** _(Sat, 12 Dec 2026 17:26:01 -0500)_
+- **[Treatments for Stroke; Cannabis Use and Falls; Earlier Use of HPV Vaccine](https://www.medpagetoday.com/podcasts/healthwatch/124250)** _(Sat, 12 Dec 2026 14:00:00 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[‘The call is coming from inside the house’: how RFK Jr is mishandling the measles response - The Guardian](https://news.google.com/rss/articles/CBMie0FVX3lxTE9wTm01YVZtRXdDRE9VRWRNOXp5ZzFTSmxIUVB5RldTa2hGcXF3Snk3ZG1rRmQ1WUZVOXZ4SzBMU0s2NkhNTlhxc3p2a3J3Nmx2d000UERvX0tDTG1xXzFpbTUtUFNleTg1M05jQjdjOG1mbVNoUVo5ei16QQ?oc=5)** _(Sun, 13 Dec 2026 13:02:00 GMT)_
+- **[We Know How to Stop Ebola. Why Can’t We Stop It in Eastern Congo? - The New York Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxPOXVWWDJJY3hPbWF6Rzg1YjAxU0dnTklXVEFIVlRBNG5SelBvT2xJeTQyRE9iSFlxTnI5c2hCYVM2Tk5ncHZ1VEgtRXBDT1kxallPWXd0ckdERmVtQmdvazRMUFJSTzdZZi1OdlE5NE94TGFxaVpRWWQtV1AyYjFqN00xVmt3Z01YMWdrdkxFSV9yRncxUk16c2hITQ?oc=5)** _(Sun, 13 Dec 2026 10:00:53 GMT)_
+- **[As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies - The New York Times](https://news.google.com/rss/articles/CBMieEFVX3lxTE5mOU9OeFRoSkZHcXJlelU4a1ZJc0VxZDVsX2dfSjExZUI5MC1VTTE0Y1BlRDVHbW1MV1l4ZzRKZWM0b3RUdkpMWkVMcHVVMXdSRjBYSzh5Q1EwLTNoeGRPVHhYaHhEUFpWWDFyejBMM1VuS2NSa0Jwcg?oc=5)** _(Wed, 09 Dec 2026 16:18:37 GMT)_
+- **[Skip the wine, lift weights: new heart disease prevention guidelines challenge old beliefs - Ynetnews](https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTERCdGlCZXNCUi0yRFBQTXc1c3RkUjF3Q1VNV0ttTXFkRklvelYtUVJfSFBabnRqSTUzOENZaDNORU5WUG1zOUZUSEtidHV1d3M3UmhESWV3ZkM4RGNZMTNFNFZfWTNxeFFN?oc=5)** _(Sun, 13 Dec 2026 02:31:02 GMT)_
+- **[Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease - NEJM](https://news.google.com/rss/articles/CBMiYEFVX3lxTE54c25pUDFGZURTQ1REaTJzaDZ4dUJDeEJfTHQ3eXBQamtBY0ZpcFlTNms1TTA1dXVndE9sME44UW5fLWx5UE4ydXlrQ1N3ODF5UUNkcDdmS0puNzlZWUw4VQ?oc=5)** _(Sat, 12 Dec 2026 15:32:17 GMT)_
+
+---
+
 ## Digest Date: 2026-12-12
 
 ### Source: MedPageToday.com - medical news for physicians
