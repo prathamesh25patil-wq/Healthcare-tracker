@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-15
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Acute GVHD Halved With Fecal Transplant Plus Prophylaxis for Stem Cell Recipients](https://www.medpagetoday.com/meetingcoverage/ashhematology/124284)** _(Mon, 14 Dec 2026 17:11:57 -0500)_
+- **[Are Orthotics for Foot Osteoarthritis Just a Placebo?](https://www.medpagetoday.com/rheumatology/arthritis/124280)** _(Mon, 14 Dec 2026 17:00:00 -0500)_
+- **[Rare Life-Threatening Disease Gets Its First Drug Approval](https://www.medpagetoday.com/neurology/generalneurology/124283)** _(Mon, 14 Dec 2026 16:50:54 -0500)_
+- **[New Federal Ban Will Gut the Market for Hemp THC Seltzers and Gummies, Industry Says](https://www.medpagetoday.com/publichealthpolicy/washington-watch/124282)** _(Mon, 14 Dec 2026 16:14:56 -0500)_
+- **[A Clinical Conundrum: Sometimes Yes, Sometimes No, Sometimes ... Maybe?](https://www.medpagetoday.com/opinion/patientcenteredmedicalhome/124281)** _(Mon, 14 Dec 2026 15:59:55 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Teen measles death confirmed in Ohio, state's 1st fatal case in decades - CBS News](https://news.google.com/rss/articles/CBMijwFBVV95cUxOMXoxMWJtY3lxYjNWZEdiVVlObkJwZUg3MEZmZ01sSzhIZm9kTGRjNVBiMjRWUS1iV2hzQzVoMEVrMFJEVjZUYTVUSU9US2E1RkxZTVViaExHTjJrZlZ3STlaX2xEbnBoV0RNWXdYZ0lzUXcxUzBqTWt0X1RHSGJxTHg1clo1cWZKZG5tdnplWQ?oc=5)** _(Mon, 14 Dec 2026 16:43:39 GMT)_
+- **[CDC, FDA warnings on injectable glutathione tied to Bexar County lawsuit - KSAT](https://news.google.com/rss/articles/CBMixgFBVV95cUxQbEFTQ0lDMWx3R2pQSERYcWVQeDM2emR6MExoX1d4VUtmSlY4YVpWRkIyN0RRRk95MzlMN3FXTnh6QTdUcFBCVEJYWEpJbE92eGpfejdNc1RUVURBQ0NWQjFjSFZYUjRRaXNBUEk2SG42anRVLXNPU05rMUFWTDJhVVlUamN1TWhXNjE5RlNlZ3A4UFNhRUxZNldEOEZJdHhNTlNLaVQ4TVB0d1VIdWJaSzNwTHV4TFNkSXlIS0EtOUNwZGlkZ0E?oc=5)** _(Mon, 14 Dec 2026 16:00:16 GMT)_
+- **[As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies - The New York Times](https://news.google.com/rss/articles/CBMieEFVX3lxTE5mOU9OeFRoSkZHcXJlelU4a1ZJc0VxZDVsX2dfSjExZUI5MC1VTTE0Y1BlRDVHbW1MV1l4ZzRKZWM0b3RUdkpMWkVMcHVVMXdSRjBYSzh5Q1EwLTNoeGRPVHhYaHhEUFpWWDFyejBMM1VuS2NSa0Jwcg?oc=5)** _(Wed, 09 Dec 2026 16:18:37 GMT)_
+- **[‘The call is coming from inside the house’: how RFK Jr is mishandling the measles response - The Guardian](https://news.google.com/rss/articles/CBMie0FVX3lxTE9wTm01YVZtRXdDRE9VRWRNOXp5ZzFTSmxIUVB5RldTa2hGcXF3Snk3ZG1rRmQ1WUZVOXZ4SzBMU0s2NkhNTlhxc3p2a3J3Nmx2d000UERvX0tDTG1xXzFpbTUtUFNleTg1M05jQjdjOG1mbVNoUVo5ei16QQ?oc=5)** _(Sun, 13 Dec 2026 13:02:00 GMT)_
+- **[Peru declares nationwide dengue emergency as El Niño heat fuels outbreak - Reuters](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjNqWDlCVHdNYXFMclFiUlBHMmZXTHBZWTVBb1VBQmU4dC1kelF2QVZiV0ttX1ZJR29GSXBteEpHbzNJX3JmNkpHRVk0QjMyUEM0cWF1VHZGbzJOSWcwc3RSY0pXejhKTVFzWDdDa3FtbzBKdk1KdDRXZGFQR2dQR1RfY1NtZS1QSWptUy1VNnJBM3BrbklyY2NVVkN4dlRnLXRkT3FJaGhfRTRq?oc=5)** _(Mon, 14 Dec 2026 18:27:44 GMT)_
+
+---
+
 ## Digest Date: 2026-12-13
 
 ### Source: MedPageToday.com - medical news for physicians
