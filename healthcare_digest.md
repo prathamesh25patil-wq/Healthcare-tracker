@@ -4,6 +4,26 @@
 
 ### Source: MedPageToday.com - medical news for physicians
 
+- **[AHA Reverses Research Retraction; Anthrax Hippo Meat Kills 5; ACA Deadline Extended](https://www.medpagetoday.com/cardiology/generalcardiology/124309)** _(Wed, 16 Dec 2026 09:35:40 -0500)_
+- **[Immigration Officer Charged in the Shooting Death of Nurse Alex Pretti](https://www.medpagetoday.com/nursing/nursing/124305)** _(Tue, 15 Dec 2026 17:44:02 -0500)_
+- **[Adults in Measles Hotspots May Need More MMR Vax Doses, CDC Says](https://www.medpagetoday.com/infectiousdisease/vaccines/124304)** _(Tue, 15 Dec 2026 17:40:20 -0500)_
+- **[Triplet Shows Promise for Unfit AML With FLT3 Mutations](https://www.medpagetoday.com/meetingcoverage/ashhematology/124303)** _(Tue, 15 Dec 2026 17:29:21 -0500)_
+- **[House Overwhelmingly Passes 'Health Extenders' Bill](https://www.medpagetoday.com/publichealthpolicy/medicare/124302)** _(Tue, 15 Dec 2026 17:09:19 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Wisconsin eclipses Pennsylvania with most measles cases in US - CIDRAP](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZE8zcWkzWGNIZEZiQjdTWDJrajJKUmR4ZlFNaVczTnhJUmtiR1ZuS1hWZ0Q2a3gyMnVtTkFxRENrSUNVRkJxb0lHdW1naktsVlVlMWd2ekx0SE83VldVVVBERlE5RUt5SnktT0Y1ZTU2dzQxRHJ2SEQ4QkhidWtOTlc2dE9veURNanRqWHNvOTlPZw?oc=5)** _(Tue, 15 Dec 2026 20:33:00 GMT)_
+- **[‘Just a shame.’ As measles spreads, Mass. parents rethink travel with their youngest children - The Boston Globe](https://news.google.com/rss/articles/CBMihAFBVV95cUxOS3I5RUxvTWYtc3Z2VXYtWFRfeWpaeU5ha1UydXY1XzNvUnVueHpBY2M4eDg2RllkMkE0TFoxQ3FWeG5uNkRZMkppbU52NkhDeW9RVDVHdGlxeGNIYk9yUkNTamZ3aVdDRWlqVkx0ZVN6Z0tjQWRuaFk2OHhTNWdfVWVmTW0?oc=5)** _(Wed, 16 Dec 2026 05:30:00 GMT)_
+- **[Georgia flu deaths, hospitalizations surge amid nationwide increases - WJCL](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVWsyMDR5NjdxQ2FfMGdPMlUtTzByc2xSdUZrOUw2MS1jcWRacndxYlpHRTRVbXQ3Nl9leC1vcnB0aEEyRkYyNVVpMGRKQXpXbkhFRXhzUTA5eU40NURwUEtMZHBTdlNheXluZ2NWV2RvcGQyUUhMUWZ2N242eFBubEVWMW0?oc=5)** _(Wed, 16 Dec 2026 04:47:00 GMT)_
+- **[Ohio Teen Dies of Measles Complications as State Governor Warns ‘No One Is Safe Now’ - Yahoo News Singapore](https://news.google.com/rss/articles/CBMigwFBVV95cUxPb3p2dWt3LWdTWnRwcTlVZGRJdEhEOGNYSndXUUUzRkJIeDlsaUxZN0VmVkVjVlVpNmtGZ2Q3VlI5R1RVOWwtNnN6d2VqVERwU0lTa19YbDVNc2lfYzFDaDZFTzBKeFZ2ZzdienRrXzBBRHZHaXVUbXdqSGxvN09qT3pvaw?oc=5)** _(Tue, 15 Dec 2026 16:48:16 GMT)_
+- **[Erectile dysfunction and low sperm may be signs of serious health concerns - CNN](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRXB2QXpzY054TjRjU1pUb0hSOW5vY2RpM09DTFdnNFNkeEZSQ0xyRmFUN21PUGd0TWtlTWtaSnFlQW1CR2IxUGZTZGRsVkphNWlOeG10X2dWNE1xVVJuT3k3c2JER01JUm1JcXVoaVF3d0o1Y2tYNDVXY0E3SXhlUFZxcDB4WVkxWjdWRFJ0RzNfUGRocmc?oc=5)** _(Wed, 16 Dec 2026 09:00:20 GMT)_
+
+---
+
+## Digest Date: 2026-12-16
+
+### Source: MedPageToday.com - medical news for physicians
+
 - **[Immigration Officer Charged in the Shooting Death of Nurse Alex Pretti](https://www.medpagetoday.com/nursing/nursing/124305)** _(Tue, 15 Dec 2026 17:44:02 -0500)_
 - **[Adults in Measles Hotspots May Need More MMR Vax Doses, CDC Says](https://www.medpagetoday.com/infectiousdisease/vaccines/124304)** _(Tue, 15 Dec 2026 17:40:20 -0500)_
 - **[Triplet Shows Promise for Unfit AML With FLT3 Mutations](https://www.medpagetoday.com/meetingcoverage/ashhematology/124303)** _(Tue, 15 Dec 2026 17:29:21 -0500)_
