@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-16
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Immigration Officer Charged in the Shooting Death of Nurse Alex Pretti](https://www.medpagetoday.com/nursing/nursing/124305)** _(Tue, 15 Dec 2026 17:44:02 -0500)_
+- **[Adults in Measles Hotspots May Need More MMR Vax Doses, CDC Says](https://www.medpagetoday.com/infectiousdisease/vaccines/124304)** _(Tue, 15 Dec 2026 17:40:20 -0500)_
+- **[Triplet Shows Promise for Unfit AML With FLT3 Mutations](https://www.medpagetoday.com/meetingcoverage/ashhematology/124303)** _(Tue, 15 Dec 2026 17:29:21 -0500)_
+- **[House Overwhelmingly Passes 'Health Extenders' Bill](https://www.medpagetoday.com/publichealthpolicy/medicare/124302)** _(Tue, 15 Dec 2026 17:09:19 -0500)_
+- **[CAR T-Cell Therapy Shows Promise in Rare, Aggressive AML Subtype](https://www.medpagetoday.com/meetingcoverage/ashhematology/124301)** _(Tue, 15 Dec 2026 16:32:14 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Ohio Teen Dies of Measles Complications as State Governor Warns ‘No One Is Safe Now’ - Yahoo News Singapore](https://news.google.com/rss/articles/CBMigwFBVV95cUxPb3p2dWt3LWdTWnRwcTlVZGRJdEhEOGNYSndXUUUzRkJIeDlsaUxZN0VmVkVjVlVpNmtGZ2Q3VlI5R1RVOWwtNnN6d2VqVERwU0lTa19YbDVNc2lfYzFDaDZFTzBKeFZ2ZzdienRrXzBBRHZHaXVUbXdqSGxvN09qT3pvaw?oc=5)** _(Tue, 15 Dec 2026 16:48:16 GMT)_
+- **[Popular supplement may help middle-aged people grow muscle — without exercising - New York Post](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNenlnUW9ETnlDdWxiUVhINGZVYlB0cWUxTjljRks0eEN3emphblpRN3NxeFBlcUVCVHRxTWgtanVwREdTTjh2Q0VyeC1ST3F6UkgxOFJNVHE5dkZGV0I1YjlvU3RkYnJlRWFVOUhPR1cxYTljUFd1NmIyYjQ3Tk1KWlVEN1pra0VoRHd0T2xOaWpCa19pSlo5WHJDTzZwdW5yUTFXMnBhcnpoRUk?oc=5)** _(Tue, 15 Dec 2026 18:42:00 GMT)_
+- **[What is holiday heart syndrome? - USA Today](https://news.google.com/rss/articles/CBMimwFBVV95cUxOYmFweHVpRmlyUTdRNklmVENJSlhZMFN5TTMwWmNuMkdvdzFKSG9FbjhBODVWVnhuWHFCSTVyaE5sdXBHS2FiNW90eFh3Qy1xVjZxX0RDRG84b3JPdGgxcF9lUDVpTE9CN2Jvb1lhS21yYjlwSDBselc2YjdiTDJHc2xCaDhNLWJsY0dBcFU0UUNlQUJ2TnRkUngyNA?oc=5)** _(Tue, 15 Dec 2026 17:37:00 GMT)_
+- **[CDC, FDA warnings on injectable glutathione tied to Bexar County lawsuit - KSAT](https://news.google.com/rss/articles/CBMixgFBVV95cUxQbEFTQ0lDMWx3R2pQSERYcWVQeDM2emR6MExoX1d4VUtmSlY4YVpWRkIyN0RRRk95MzlMN3FXTnh6QTdUcFBCVEJYWEpJbE92eGpfejdNc1RUVURBQ0NWQjFjSFZYUjRRaXNBUEk2SG42anRVLXNPU05rMUFWTDJhVVlUamN1TWhXNjE5RlNlZ3A4UFNhRUxZNldEOEZJdHhNTlNLaVQ4TVB0d1VIdWJaSzNwTHV4TFNkSXlIS0EtOUNwZGlkZ0E?oc=5)** _(Mon, 14 Dec 2026 16:00:16 GMT)_
+- **[As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies - The New York Times](https://news.google.com/rss/articles/CBMieEFVX3lxTE5mOU9OeFRoSkZHcXJlelU4a1ZJc0VxZDVsX2dfSjExZUI5MC1VTTE0Y1BlRDVHbW1MV1l4ZzRKZWM0b3RUdkpMWkVMcHVVMXdSRjBYSzh5Q1EwLTNoeGRPVHhYaHhEUFpWWDFyejBMM1VuS2NSa0Jwcg?oc=5)** _(Wed, 09 Dec 2026 16:18:37 GMT)_
+
+---
+
 ## Digest Date: 2026-12-15
 
 ### Source: MedPageToday.com - medical news for physicians
