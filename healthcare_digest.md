@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-17
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Study Questions Benefits of Tamiflu in Critically Ill Flu Patients](https://www.medpagetoday.com/criticalcare/generalcriticalcare/124319)** _(Wed, 16 Dec 2026 18:30:00 -0500)_
+- **[Vast Majority of Iron Deficiency in Pregnancy Goes Unnoticed, Study Finds](https://www.medpagetoday.com/meetingcoverage/ashhematology/124324)** _(Wed, 16 Dec 2026 17:45:57 -0500)_
+- **[Afib Ablation Inches Ahead for the Symptomless in Randomized Trial](https://www.medpagetoday.com/cardiology/arrhythmias/124323)** _(Wed, 16 Dec 2026 17:43:33 -0500)_
+- **[Daylight Saving Time and Health Risks: What a Large U.S. Study Reveals](https://www.medpagetoday.com/neurology/sleepdisorders/124322)** _(Wed, 16 Dec 2026 17:34:42 -0500)_
+- **[More Evidence Links Obesity to Stomach Cancer Risk](https://www.medpagetoday.com/gastroenterology/gastriccancer/124321)** _(Wed, 16 Dec 2026 17:19:23 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Pennsylvania reports 2 new measles deaths, bringing national total to 20 - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMijwFBVV95cUxOUFVjZHhfTzdHeFFzdzZXNTRDWHB1WjBGVGhTbWNpTGpVZnI1Wldtbm56QWxaLW5vRWFrWkVFTms5Sk1nanZ4S0JLMWw0NXZWTFk5aVJHUjNyd0x1WjlJcnB2TmpJTHZESjJBbnNDSHVGLXhOWGZXZlN2aHdpeGRYR0d5ZVBvcUg5bThjaTJYONIBlAFBVV95cUxNaml2cVFycno2OUh6NlptUEQwZk1CTDlLRE9iX2dfTC13bXF6QmxaRzc4Uk9Pc2F4NzJpSEVqT183WHdYNndkeEpMSE5sZDhzMEhyNUlhR0pUU1NGb215VXVqOEtQTjdfdzZKT0xMRGlBQUo3MVAzQmp2WmhrNHZXaW16TlRyQTEzc083ZmZIMkIxbFV4?oc=5)** _(Wed, 16 Dec 2026 23:47:05 GMT)_
+- **[CDC’s early-stage plan to re-eliminate measles - Politico](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS0RFYkdJTkNKc0FFaXV4Zk8wTDFoampfbjFHQ1NCamdIMVN2VzlvSTVRLTk1aGxEQ0d3X00zMG1mblNsQVU3bk55R29NQVY2UkpUU0paMmtnSnhVMGlHX0tGWjR6RnVPMjlnSkJ6WG96bzNLUGpFTG4zRk1qSE5fN0ZMcTJvVjJlZW1ONkdpWWJwSWpnNzVoWld3bWpJemJWQy1UVDFvanUtYXJ5NVEwT1A0Wnh4dDdB?oc=5)** _(Wed, 16 Dec 2026 15:00:00 GMT)_
+- **[‘Just a shame.’ As measles spreads, Mass. parents rethink travel with their youngest children. - The Boston Globe](https://news.google.com/rss/articles/CBMihAFBVV95cUxOS3I5RUxvTWYtc3Z2VXYtWFRfeWpaeU5ha1UydXY1XzNvUnVueHpBY2M4eDg2RllkMkE0TFoxQ3FWeG5uNkRZMkppbU52NkhDeW9RVDVHdGlxeGNIYk9yUkNTamZ3aVdDRWlqVkx0ZVN6Z0tjQWRuaFk2OHhTNWdfVWVmTW0?oc=5)** _(Wed, 16 Dec 2026 05:30:00 GMT)_
+- **[OpenAI Foundation commits $200 million in grants to fight TB, newborn deaths - Reuters](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY2F0Z1lKWE5UelpCbXl4eGpMR3VNYTlFVlcxZ0lJenE5c0xIWm9lcGk5U0k5Q3NKaTE3OF9oQ0Q2UW0ydzRpTzFRZXR2UGZXV1pFb2dtcl9IWTdFWWlnSVJTUEdzcWNiQ1k5UEdyNlhlRE1UcmFCcHcwd01qU3BpUVJ1MjdhajRoTXg0Xy1JMDF3dG00VkVSNmt4bmZUZmItOWtiZldlTVNCZlo1cWhGT1ZsTzAzSV9lUXhsTURDdXhzbzgwZmNHamdLUjVJZllHN3JMR0p1cw?oc=5)** _(Wed, 16 Dec 2026 16:44:00 GMT)_
+- **[NC child dies from flu complications as respiratory illnesses rise - WRAL](https://news.google.com/rss/articles/CBMimAFBVV95cUxNczdEdHNhdUdDUVRlNWRhbVJQUlgxMGxTRGlEdDBzem8zdTA1WGFQelkxeHY2ckVKWTZ3bldYS3d0VEo0Tm5lOFRLWFN2dGFHQW12QW0zY1E1bGZKY0ZnZ2VMUmFkRW9DZUZZTU5tVWMxa3hNemswY0E5Rk9icklOTFEyLWxwY0hHYVR0bXpmeEFFdkluQjBBQQ?oc=5)** _(Thu, 17 Dec 2026 10:34:32 GMT)_
+
+---
+
 ## Digest Date: 2026-12-16
 
 ### Source: MedPageToday.com - medical news for physicians
