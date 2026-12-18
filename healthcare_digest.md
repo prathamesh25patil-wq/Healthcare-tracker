@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-18
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Risk of Recurrence Likely Modifiable in Placental Abruption](https://www.medpagetoday.com/obgyn/pregnancy/124342)** _(Thu, 17 Dec 2026 17:28:07 -0500)_
+- **[Antibiotic Irrigation Reduces Risk of Implant Loss After Breast Reconstruction](https://www.medpagetoday.com/hematologyoncology/breastcancer/124341)** _(Thu, 17 Dec 2026 16:50:37 -0500)_
+- **[Top 5 Things Doctors Should Know About Healthcare Cybersecurity](https://www.medpagetoday.com/practicemanagement/informationtechnology/124340)** _(Thu, 17 Dec 2026 16:32:55 -0500)_
+- **['Tis the Season for Viruses; MD Questions Cancer Blood Test; $500 Testosterone?](https://www.medpagetoday.com/popmedicine/popmedicine/124339)** _(Thu, 17 Dec 2026 15:43:03 -0500)_
+- **[Do Americans Trust Doctors Over AI Medical Advice? New Poll Weighs In.](https://www.medpagetoday.com/publichealthpolicy/generalprofessionalissues/124338)** _(Thu, 17 Dec 2026 15:39:04 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Indiana reports 2 more measles deaths, including an infant - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMimwFBVV95cUxOd1RaYjJfejJxT2xwQUJXUTZvRVozeTJSN2pIWVlwT3AwbFN5d0xkWGpTZmlFMW1mYlR2S1Zub3MxYVM1aThJMnNhRFRzX05QMnplUDRFUEhIa0xhOWJGU2FPMVp3Z3VZWjFBNUxTUldpUTFTLTR6ZERUXzJlZWs1amNEZGFmS0JmZm81NV9iYkRseGhfdXFnbVRLQdIBoAFBVV95cUxORVF5YTZjTXVIaU9mWWVvcjVkTzh5REVKRmRCWlBfdmFRaEVSR0ktYjVPVVZ1azN6LTM4MGZ0U3RXUUxhR2g2T2VBcGkydF9SckE1ZDFKa0RfVGpsd1FHNktTVWJRZ0JmeGlodmV0QnVqM0Vxa1UwU2RxTmpZQ2VmVk9pYWY3THlwWkJvbGhHaHpLdUd1ZkVYVW9yY1RwemZY?oc=5)** _(Fri, 18 Dec 2026 00:56:13 GMT)_
+- **[Opinion | Answering your questions about getting another measles vaccine - The Washington Post](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFZGazRKT2lXVDVpTlo3T25sMUZjdDNqZnp4ZXZvM1FtNmppbVl2ajl6VmFGV1NJRnAzckxtX2puYzR4TDJxZjNVWGxvWjVOcV8xT0JsSV9VUl9OZWV6MElyXzg4RGdQLTVvSDZ1dkNtdkJDbnBWZ1hWY0pNTnZWdkdtV2tXRXJpT0FNUTdkYzlJbGdELW5uZV90LWNBSV9tclRQbElkb20?oc=5)** _(Fri, 18 Dec 2026 05:30:00 GMT)_
+- **[2026 Breakdowns of the year - Science | AAAS](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QVENLazFyY2Nsb3F1dW1hbFlZNEhtOGNTeVVta1NNNTZLczNOSDdJTkdYeXk5RHdUaTZIZVJDNWt2SDZPd2l3ZXVBdjhsQW9kZndIN1VKZmJIV0J6LUloTg?oc=5)** _(Thu, 17 Dec 2026 19:05:08 GMT)_
+- **[California officials reveal bombshell finding on extremely rare cancer cluster that killed kids in wealthy enclave - Yahoo](https://news.google.com/rss/articles/CBMioAFBVV95cUxOUE02dVo0ZER2d0JTZmhhcFVCcm5MTnpLbWpyNjNFZHUyNjZZSWF6cWtSb1g5elEzQ2lGMVVJUnJzUmhFbE1lUlJndURhWFBsb29JNWNWbFY4dklkZFZxMmxLWnNLWmJEcl9OM19vUzZwWlI1ckRkbGxUdE1qTFp2NUZ5cHBwNE4wQjBCZ19iNjg2Z2ExM0thT3BCTGtPUmRP?oc=5)** _(Thu, 17 Dec 2026 22:03:49 GMT)_
+- **[Deadly sickness surge hits California city with hundreds rushed to hospital in just a week - New York Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcERtX0FkZk9vX3d6Q1dMUno2V1VFQU5UZXBna3I5ZEZLSTBKQ2hlRWdJYXJFQTlzbnVabklxYm1ON2h2Z0ZFOEVkOFZUUUpKTUhkeW5TREtlNVFuaDdVdDFSNVF5M25JcjlsTUt0a3RMOHhPWDhPT01YbWZtWHNKXzc3VDU3WEo3XzNZOXc1XzBuQlZIWDBwNHBNTQ?oc=5)** _(Fri, 18 Dec 2026 01:09:00 GMT)_
+
+---
+
 ## Digest Date: 2026-12-17
 
 ### Source: MedPageToday.com - medical news for physicians
