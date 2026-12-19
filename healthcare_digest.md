@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-19
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Federal Vaccine Panel Elects Skeptics as Its Leaders](https://www.medpagetoday.com/infectiousdisease/vaccines/124360)** _(Fri, 18 Dec 2026 17:43:53 -0500)_
+- **[Luigi Mangione Gets Over 35 Years in Prison in Killing of UnitedHealthcare CEO](https://www.medpagetoday.com/publichealthpolicy/publichealth/124359)** _(Fri, 18 Dec 2026 17:41:37 -0500)_
+- **[Is Breast Cancer Screening on the Decline?](https://www.medpagetoday.com/quizzes/news-quiz/124358)** _(Fri, 18 Dec 2026 17:00:46 -0500)_
+- **[Nonsmokers and Lung Cancer; $100M for AI Research Inquiry; Sunscreen-Cancer Claim](https://www.medpagetoday.com/hematologyoncology/lungcancer/124355)** _(Fri, 18 Dec 2026 15:43:44 -0500)_
+- **[Exploring the Options for Relapsed Myeloma After CAR T-Cell Therapy](https://www.medpagetoday.com/spotlight/multiple-myeloma/124353)** _(Fri, 18 Dec 2026 14:08:08 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Nearly a quarter of this year’s reported measles deaths were announced this week - The Washington Post](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWEtVWFTS2tOdVBqQm9ZUTVYN3FkMzBhc3YxM1BEbGlUdzhkZUZHdWNLS0dHajAwYWFuMEM2bGpsdE0xRzlmLTliSVVrblo1YVZXMHlIa29Tc0dhMUJwWlZBRWhtaU5CNXZjOHF3UWlWQW9SMk9Ram1PT2pzQnRnQk90UzFVSUZXUElfU29lQ0pQa0t2UWpzMHBLWXZ2RVZCV0dxN0VXWlpnSDBPd19YNVVrWTdmM20wWklzZEJPY3ZDZw?oc=5)** _(Sat, 19 Dec 2026 02:00:00 GMT)_
+- **[Ohio proposal could change school measles rules - FOX 8 News](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbXdWMmFzeTBMWk82Sm81MmY2Qk9DRjJIcEg4RUJQV2tLY0RJZFZDTHNmdElPc284RUZpV0JsUGZPRUxWaUdoelY0VEZkWHBjRTY5c2dNbk92V0p3YkhfclVmTnhQc0ZRc0VBV29VNkROaUdhb0h4ZDRQSzI1aFg0bHh0NkdFX3lwVzdabDVERG1xaWJla3pkYjdR0gGfAUFVX3lxTE4xQnZ4YUJOYkllYW9lV3ctWU1vUEFqQzJjcVdHNnRnZUkwU1RmdkNNY3dqS3ViZ2ZsWG82X1k4ZG9rdmxieHRSU2l3cHI5bHp1ZWNVTElsNVJYVVZHbnVrZG5fcjBCVjBQdHJUbDQ3NGwzSEtDT21sbGxvTEg1MHJOaDgybDJ6Zi1ScUxDcE10VzliSUdrUXVXRjZtU1NGaw?oc=5)** _(Fri, 18 Dec 2026 17:17:56 GMT)_
+- **[AI could spot early signs of Alzheimer’s in under a minute - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5EUmgwUlNUM0ZLeUlMSnM1ZVNHSnNxMHZvdkJFRWZhTlhPSWZNZ2h6V2xVZkZKZXNDLW8yV0xrWFJRWmN1U1BOSXNfM25YM3hQT2hFQVAtMEQtdFotSWtpNkdDWUZkR29vVzFhYnRwZw?oc=5)** _(Fri, 18 Dec 2026 12:54:01 GMT)_
+- **[As measles cases close in on 10,000, CDC begins work to regain control of the virus - NBC News](https://news.google.com/rss/articles/CBMilgFBVV95cUxQN09FTEMzYlllc3pxR2J0NFNUb2FTbnIyZlUwMmhsTEFwOWhwcWUwVE9tNjBmYzlJdHlwWU5YMjhqV2pEVWFOT0VUeGEwN0hLVTB0b1NJZUxTbTQ0MEdnemZtZktJYTE3OTFiMGdnS0d0bHowTzJ0WUNJd01ndENmNWZIaVRqSEJReXhHUi1GOWNPaVFOYWc?oc=5)** _(Fri, 18 Dec 2026 20:40:33 GMT)_
+- **[California finds cluster of rare childhood bone cancer in Orange county community - The Guardian](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2RGLXRMS09sVDdVb2NjSGU0el84UTZtM252bFVqM1lrcUFWbmlESVE3R1FYSDBJLVFNV184MlZPUWxxcUhCNXc2RzZUR1dUQ0NzTWV4dnJjWEJtc2hlbTU2Y3RaYUxZZVFnWDBjUmVZMVBHZVZZNWJJM2RYYTJvWA?oc=5)** _(Fri, 18 Dec 2026 22:11:00 GMT)_
+
+---
+
 ## Digest Date: 2026-12-18
 
 ### Source: MedPageToday.com - medical news for physicians
