@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-20
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[30 Years of Statin Data; Cooling Saline for Thrombectomy](https://www.medpagetoday.com/podcasts/healthwatch/124354)** _(Sat, 19 Dec 2026 14:00:00 -0500)_
+- **[Patient Care Is Killing Us](https://www.medpagetoday.com/opinion/second-opinions/124345)** _(Sat, 19 Dec 2026 12:00:00 -0500)_
+- **[The Question Doctors Hear All the Time](https://www.medpagetoday.com/primarycare/generalprimarycare/124352)** _(Sat, 19 Dec 2026 10:00:00 -0500)_
+- **[Federal Vaccine Panel Elects Skeptics as Its Leaders](https://www.medpagetoday.com/infectiousdisease/vaccines/124360)** _(Fri, 18 Dec 2026 17:43:53 -0500)_
+- **[Luigi Mangione Gets Over 35 Years in Prison in Killing of UnitedHealthcare CEO](https://www.medpagetoday.com/publichealthpolicy/publichealth/124359)** _(Fri, 18 Dec 2026 17:41:37 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[CDC reports sharp increase in 2026 measles-related cases, deaths - The Hill](https://news.google.com/rss/articles/CBMiigFBVV95cUxNdUdjMFJaLS0zTHptM1BtMmJ5c3Y2NlVnSnFhQ0tGTlpSUU1yZWpqTEF2Q0NTZ2ZzU2lTeXVzSmVWbFRsNkN1WjdNZDJfUzdNWDdxbUkzc043V0FsUnhKZWU2UUdHQ1RVQVRMRFBFalBjbUhOZTV5UkU2Tzdrbk45WExUWldPSnNzRGfSAY8BQVVfeXFMTTVlZkNheFJrbWhOVGg5ZXlBanVGVkRTSjdMcVhYWkNsU1RJZV9CZVpJUHNHYWFqeFEtcnZObEF6bGNvTU9YRVlNa2JLRG16b3c1MUktSzRpNXpic3BqZXI0aWtxbnh0bkFzSi1Ib1o0QmN1a1JjSkdQVFQ4aDBLOHJiUWlPSHlaN2lVd2doaHM?oc=5)** _(Sat, 19 Dec 2026 16:27:00 GMT)_
+- **[Residents concerned as cases of rare cancer emerge in Riverside County - KTLA](https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWFVbEIyeUN5NU9JTlJoZ2NWZ3l1SWdCQW1VM2lyWWhjMjRoWHRoYTBRWkdKSlhHejRtMHlIZk9haGFhNVFsT0tnV3V1R3FDRXhQMlc2SHZ0Rm1ESHhnZmt0VGlBelRXaE1ydkpsRGpyZDRQM2FBeHduV1NGcjNWVlNR0gGHAUFVX3lxTE4tOFFaam9KejM5d0F5S09qMnZ1bUJLZnJ4WUJ2MUV2VU5zN0ZCQUVGWjZBdENjZ2ZYSVZKSndVWXVzRFZ3eDZYb0VaeEpkV2toN0x2Uy1WWDRUWVFhNFBQenNJZUh6eTZ5R21oRmZCb2h5ekdReU8xN0lMMTZPRGlsV1IzUWJUdw?oc=5)** _(Sun, 20 Dec 2026 04:19:45 GMT)_
+- **[She noticed a red spot on her thigh. Then came agonizing pain. It took months to learn why. - CBS News](https://news.google.com/rss/articles/CBMingFBVV95cUxPX2FBRHo2NUVLcHAwWVZPaVdoSUU4REJRdFdTYXFlNGVxcWFMY1VnWWFmMGhjTVYxN2pYRGR3VTlJdTBkSnlPZWtMMTZMeFhqMy1LOTI4bzNSclMzd3RFTmxtaWtTcEZ5ME5HcURJVmtmRU5zbFhkTlVOcGcxaGxydkxtSVE1U3FiaWg2SFFsQ2ZFRXBUSDZRTjE0LXZlQQ?oc=5)** _(Sat, 19 Dec 2026 13:00:00 GMT)_
+- **[Deadly sickness surges across California as nearly 500 killed, 18K hospitalized - Yahoo](https://news.google.com/rss/articles/CBMimgFBVV95cUxPcGxkakNIbHlZb25oeVVpWDVrTk5vSmVNWkZ1QkppS3B2bmtpdlVuU25VR0hGanpfVEhMNDM1ZGVzRzEycFhuLVVCYnBvd0FNQzN6cEM5QUlLejRlLXVTQ1p2U0Exa3R2SmhwS2lqblJiNW9KUHl3NmRyaDhlS3B5TEl6aFE0ck5INTRZb2pnRkRxR3pLNzdIWUR3?oc=5)** _(Sat, 19 Dec 2026 20:58:24 GMT)_
+- **[Nearly a quarter of this year’s reported measles deaths were announced this week - The Washington Post](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWEtVWFTS2tOdVBqQm9ZUTVYN3FkMzBhc3YxM1BEbGlUdzhkZUZHdWNLS0dHajAwYWFuMEM2bGpsdE0xRzlmLTliSVVrblo1YVZXMHlIa29Tc0dhMUJwWlZBRWhtaU5CNXZjOHF3UWlWQW9SMk9Ram1PT2pzQnRnQk90UzFVSUZXUElfU29lQ0pQa0t2UWpzMHBLWXZ2RVZCV0dxN0VXWlpnSDBPd19YNVVrWTdmM20wWklzZEJPY3ZDZw?oc=5)** _(Sat, 19 Dec 2026 02:00:00 GMT)_
+
+---
+
 ## Digest Date: 2026-12-19
 
 ### Source: MedPageToday.com - medical news for physicians
