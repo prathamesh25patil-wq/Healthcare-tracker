@@ -1,5 +1,20 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-21
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **['That's Ridiculous': What We Heard This Week](https://www.medpagetoday.com/opinion/what-we-heard/124357)** _(Sun, 20 Dec 2026 16:00:00 -0500)_
+- **[Deciding Who Sacrifices Is the Hard Part of Fixing U.S. Healthcare](https://www.medpagetoday.com/opinion/prescriptionsforabrokensystem/124346)** _(Sun, 20 Dec 2026 12:00:00 -0500)_
+- **[Even With Volunteering Option, Millions of Medicaid Recipients Could Lose Coverage](https://www.medpagetoday.com/publichealthpolicy/medicaid/124356)** _(Sun, 20 Dec 2026 10:00:00 -0500)_
+- **[30 Years of Statin Data; Cooling Saline for Thrombectomy](https://www.medpagetoday.com/podcasts/healthwatch/124354)** _(Sat, 19 Dec 2026 14:00:00 -0500)_
+- **[Patient Care Is Killing Us](https://www.medpagetoday.com/opinion/second-opinions/124345)** _(Sat, 19 Dec 2026 12:00:00 -0500)_
+
+### Source: Healthcare Source
+
+
+---
+
 ## Digest Date: 2026-12-20
 
 ### Source: MedPageToday.com - medical news for physicians
