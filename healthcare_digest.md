@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-22
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Esketamine Generic Approved for Depression](https://www.medpagetoday.com/psychiatry/depression/124383)** _(Mon, 21 Dec 2026 17:36:28 -0500)_
+- **[Medicaid, Obamacare: House Democratic Leader Unveils Week-1 Agenda for New Congress](https://www.medpagetoday.com/washington-watch/washington-watch/124382)** _(Mon, 21 Dec 2026 17:08:29 -0500)_
+- **[RSV Vaccine Effective in Seniors Beyond a Year but Wanes Over Time](https://www.medpagetoday.com/infectiousdisease/rsv/124380)** _(Mon, 21 Dec 2026 17:00:00 -0500)_
+- **[Xylazine Urine Tests Authorized by FDA](https://www.medpagetoday.com/publichealthpolicy/fdageneral/124381)** _(Mon, 21 Dec 2026 16:25:11 -0500)_
+- **[Could TILs Help Reduce Chemotherapy in Early Triple-Negative Breast Cancer?](https://www.medpagetoday.com/meetingcoverage/sabcsfuturefocus/124379)** _(Mon, 21 Dec 2026 14:57:36 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[MERS cases confirmed in China: Here’s what you need to know - Al Jazeera](https://news.google.com/rss/articles/CBMioAFBVV95cUxQX056a0dJbERMaC1YbDdST3hEbFJ2VUg0ekViSTVWMHBmR0RFWTl2bDk0RjNHWW1yd1JLTWdKM1NRNnM2RVhHalItbEczbGxyZmQ5TEtoLUQ0WEtWemNxaExqbGNJQzJsVGZtUi1CUU81Smx4djFUcjZ5c3dkMkRVTFZEdmFJdUU2dWlETHVWMXZSTFp1STVtV0s4bThOZDly0gGmAUFVX3lxTE9MSzVzY05MSW00alFvX0JuVUdSaG9JcHBBR01ZdFI1S2xYRThZLVFFVGstdUNQNmUtaFFYcVZwNFVZUEhPOXZ1bHlYenZ3LWVocnlKeGg1SWQ4N3VRUWw3MHJXVE0wMFRFLVEwTi1YZ0RvTHdkMGdodkU2SUF0dklLemJTOW1nTmU1ZDFBb3h2a29HTi14cC0xTXFaSC1fdGZWOFNyQnc?oc=5)** _(Tue, 22 Dec 2026 10:25:31 GMT)_
+- **[F.D.A. Approves Blood Test to Detect Multiple Cancers - The New York Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxPYk1LeXAwZi1ldGZWdS1LRjZqb0VXa05RV0duZ3pibU44RW9udURrdXYtOHhaZkhzY2VPaWU1a0VoUUwycVNXVFhHSUxDejhSd05OZFFQdmExLXFpZVV1WkdMSEtVdEVFc0hmeklNUEpsaTFNWFNSOXJkMXJwRFJ6OHRPVkI3Wm83UHc?oc=5)** _(Wed, 16 Dec 2026 15:07:09 GMT)_
+- **['Tripledemic' of 3 surging viruses may complicate the holidays - USA Today](https://news.google.com/rss/articles/CBMiowFBVV95cUxONUh0NzZTNnJhRVR2UmtqSUlKMHozV3pua19PMC1HZUduenZDdmlfcTdTZFJhZ01qNEh3RzJyOUk2Z2hHbU9mZTlkYnFSa0puQ0pUUjRLcHpaOHFHRjA1WFZUT2xFYUFYOTZSNHJhdlowd2hyM1NQMlN5aGttbGFaWDYxdVNvWm14ZGN0dUFzcnpYNzJXMTdjc3N0ZmFqZkFVMENJ?oc=5)** _(Tue, 22 Dec 2026 12:33:00 GMT)_
+- **[Metformin No Longer First Choice For Diabetes: What New Guidelines Say - NDTV](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZlp1MUNvbV9vSVRJUEI2RktZTmVKZ1VSM1doQjVRS0ZTTUdWQ2lXTTE0RXhSQzFYQTBJamtIand0UmZtZ2lCUlJVcmRzWFRHSjJCTnFKTWkzTXhubW5fRFZrQnA1cXVFRWxzYmhHM0RIbUN3Q3JXTkhZQXFMdmVzLVRVdTBWNlMteFhWbFdaQ29IdDZ2VTYwY2N1RGQzanlGNS1jYmIzRnlzdw?oc=5)** _(Mon, 21 Dec 2026 06:35:53 GMT)_
+- **[Your Top Health Questions of 2026 - The New York Times](https://news.google.com/rss/articles/CBMidEFVX3lxTE9WbzkyVHpXVzBscG53d1JzbjVUcGZIY1hQNFZucUJobW5ZMWFyOTBjc1oyUkhJQW95bk5ZR0ZZeFY4QklNbVJtQWVKbGU1dTBHc3JVMU05Mlo5emFKYkQtU0NOS05LQzkyQ240bnZvM29wbmJK?oc=5)** _(Tue, 22 Dec 2026 10:00:15 GMT)_
+
+---
+
 ## Digest Date: 2026-12-21
 
 ### Source: MedPageToday.com - medical news for physicians
