@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-23
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Urinary Infections Linked to Increased Bladder Cancer Mortality](https://www.medpagetoday.com/hematologyoncology/othercancers/124402)** _(Tue, 22 Dec 2026 16:32:23 -0500)_
+- **[Real-World Data Back Palbociclib in First-Line HR+/HER2- Metastatic Breast Cancer](https://www.medpagetoday.com/hematologyoncology/breastcancer/124392)** _(Tue, 22 Dec 2026 16:30:00 -0500)_
+- **[CDC Releases a Measles-Response Plan, but It's Short on Specifics](https://www.medpagetoday.com/infectiousdisease/generalinfectiousdisease/124401)** _(Tue, 22 Dec 2026 16:28:57 -0500)_
+- **[How Will Giredestrant Fit Into Early Breast Cancer Treatment?](https://www.medpagetoday.com/meetingcoverage/sabcsexpertroundtableebrca/124400)** _(Tue, 22 Dec 2026 15:49:44 -0500)_
+- **[Blueberries and Brain Blood Flow; Anti-Tau Trial; Profound Autism Risk Signature](https://www.medpagetoday.com/neurology/generalneurology/124399)** _(Tue, 22 Dec 2026 15:26:42 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[US CDC sets out plan to regain measles elimination status - CNBC](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdTREQm1HYldrVzgzS2xfNDlhdDBna2ZKNExnLVNadTlFM1JjNTRzY1dDS1UzdjBuVGJEdDNvdGlQcFA5T192Z0NVVEpXMHlQMWZLYjlaZ0psLUktcGVRcVdBWW1MSnN0RkhUbW5MMHhEb2FRRVZ5UWlKNG5RNVhtQXpWNEFlUVlrcFJ3VW1CR2JtMkRxZ3c1b2pR0gGfAUFVX3lxTE1Lanc2WlZwaTY4emNfQjVNbzVrMmw3S3V1OTJxYjU4SE4wbGpHQ25FMHQ3MTlRMWU2WDYtUFQwYlh2WnBrMmNJOElWUDZ1X1JxT01wSlg2cUU5bnNmUllOQm81R2JSVDh3Z2ttQlZsakI1T21XdjY2TndHbWVZa1UzbENTSExOOHdYd3ZEaERlNFpGQnlseUNKakt1a3lYTQ?oc=5)** _(Tue, 22 Dec 2026 21:39:10 GMT)_
+- **['Tripledemic' of COVID-19, flu, RSV surges amid holiday season - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMimgFBVV95cUxPWVY4NFR4M0Q1eEZnZExjeG83NndlNGtqOFFtMEwtZTRGUlROVWgzWnFQbFhsOU5fYzd2V09oLVpiTXBweDNoU1lxckFTU1p3Y1BhMDhpVERsT1pLaEVwZThyMlo1STB3VEk0eXVvUGRBTGM2SlN4TTVUNjI1dGlPWGZHUEFnak1aZjhQbG4xcHQ4Z20xQk9UQ21n0gGfAUFVX3lxTE0zZkhrRXBiOFJhVTdyOUltSUoybjhSZ0hLWU1Qc21EUExBS2ZXOHM3Zm03UXlEcnJ5TU51N1BYU0RteXJ4TUdGR0JRa2JQMm9VYU8yRkdwbGtBX3lIdHAzLVlhUmIteVFTSlkyNGRXcUJ2WWN5a3VSLXFPQVNMeVhVOFFnMi1abVlQRTA3V19vREQ5VkFJV1lKNTF6SDlBVQ?oc=5)** _(Tue, 22 Dec 2026 19:22:40 GMT)_
+- **[CDC warns mpox clade 1b is becoming predominant in US - CIDRAP](https://news.google.com/rss/articles/CBMihgFBVV95cUxNVDlwTVVmUDJuZjJBWWJZaTVCM0FXSE1rbG5DMFJvQ0IxSVMwTFNqNEZPQkRLanNYMDFXQ2ZiRVB3UFVQU1VMS21XNzkwQVJvMDRzdzRjcFNFcWlTTGJISkYwVlRtVDVjQzU3U3p3VHBScmlFWXZmOTJxWkN6S3VTX0JjYWdyQQ?oc=5)** _(Tue, 22 Dec 2026 20:48:00 GMT)_
+- **[2 unvaccinated children diagnosed with measles in King County; multiple locations exposed - KOMO](https://news.google.com/rss/articles/CBMi5AJBVV95cUxPSmd0R2NadVZjamQ4U21mX2VrUXBfNkhyTjNNMnhjRHhIZENVSjlGQWpBa1pSRnNIaHhKVUd4WHlWaUUtaF9YMGcyc09wcUdFRXJKaWpTcU9XSlR5aVAwcnpub29wME5LN0FpcDlqNUpJaE5JRzFwZHZaWHRjVVdMMUJmOXp0cV93aWN1dDY3UV9hNjFYS25tSE5oMm41WEtqZGN3QWg2UDlreGRqeG1ZX0JMR0VXQ3hrMjJIMEhPMXBNQU93OHBRTE5pLVA0eWV0Vk5CVHJySWdqZkljVko5ZkhUVWdpWVAtSjR5T1M0ZXh5T1hQdG13S0I4NHc4SzVZREtPVk5pNzdVTXE0cXRicHlUNWh1djlCdC1abmotcXB1ZkVDT0NmMUZqVGo5UWhvRERYMkZaMGx4Zjc4UllsWFcwalNVbHVHeHlYOFhuVGhpNGE5U1VvMzZoTFROMG1xaHp3SQ?oc=5)** _(Wed, 23 Dec 2026 03:09:57 GMT)_
+- **[Norovirus Outbreak Map Shows States with High Levels - Newsweek](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ29hLXlyN3lUZmMtUGJaVXB3ejZjM3hlaEpraThmTmNwSFJtMTRPWGN0TktKNTVNTHczNW1KRGJKRng2azlYZWVoemllVXVEaWYwQ0stVldqRmtXa001WklXdThTcDdVNThrSmljVk9jNHZaTEhUeDRreW13bjdoUQ?oc=5)** _(Tue, 22 Dec 2026 16:36:00 GMT)_
+
+---
+
 ## Digest Date: 2026-12-22
 
 ### Source: MedPageToday.com - medical news for physicians
