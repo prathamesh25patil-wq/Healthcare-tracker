@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-24
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[FDA Will Decide Next Year Whether to Approve the First Psychedelic for Depression](https://www.medpagetoday.com/publichealthpolicy/fdageneral/124420)** _(Wed, 23 Dec 2026 16:57:52 -0500)_
+- **[Bleaching Away Cancer? Disappointments for Big Pharma; Ultrasound for Brain Cancer](https://www.medpagetoday.com/hematologyoncology/othercancers/124418)** _(Wed, 23 Dec 2026 15:50:50 -0500)_
+- **[Boston Scientific Pacemakers Flagged in New Safety Investigation](https://www.medpagetoday.com/cardiology/generalcardiology/124417)** _(Wed, 23 Dec 2026 14:04:31 -0500)_
+- **[Suicides During Holidays; ACA Ghost Networks; AI Anxiety Fuels Existential Dread](https://www.medpagetoday.com/psychiatry/generalpsychiatry/124414)** _(Wed, 23 Dec 2026 13:03:39 -0500)_
+- **[Diego Maradona's Doctors, Caregivers Get 3-10 Years in Prison in Soccer Icon's Death](https://www.medpagetoday.com/publichealthpolicy/ethics/124412)** _(Wed, 23 Dec 2026 12:23:14 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[‘Highly contagious’ virus sweeps California. CDC has a new plan to stop it - Sacramento Bee](https://news.google.com/rss/articles/CBMibEFVX3lxTE1CSzlVZ2pFb1ZQb0kxVEJqVHFmUGV1Wm5JVllYSXpqdXBiNFM2UXYzdE5xNk1PSS01YVB1LUEzVWh2aXVnSlRWNUlrYzV6U2UySXluVE1QVV9rdzNmcFYwMjdINkFtNUpjMkd0NtIBbEFVX3lxTE14S3ZDS29uWHNROFZqZjQxTGVsLVBxc2lFMGhkZXl3OG9tcWlRZi1JYmpUc1ZYaTBNa0ZieTVBT254dWc2dlJDaXlwUXI3ZWtPcG12bFBCakprZ1UtOWtQTlc1UDlEN21kTjNXdA?oc=5)** _(Wed, 23 Dec 2026 21:09:00 GMT)_
+- **[Doctors say no cause for major concern after CDC issues mpox health advisory - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMimwFBVV95cUxNXzRyZ1dHNXNaVkN1VEJBRi1HbWZZU2pERy1mX3lJcWJsZGNablQ1REhFMGtsR3BkU05XN2pGRFBEWW44eHM4WDdPU2NNbkhlS28tSW1fRW1fN2xNNHotdWNkcDhxWTJrR1l0M1JzYU5hWUdzQkYyR2NiT1dvNFVLN3p5RG9oYlVOSHJpWWlNUzZZTVhZWUZ2UGVpc9IBoAFBVV95cUxNeEl3UGRNN0xKSjRkaWNhQjVOcTNpWkZ4Ukg3TEFwcWRTYnJ5S0JnZnM1amlaYU5leWJjZUJJbUl0TzhSM2lzMlhiQnJSS3N5U3Y4VDJZQUdtZXBfQk53OEJYTG9ValJyeDlGRHVGeU9IeEVCOU9rUGhZNEszWkRhbzVzazVCeHpzeEtoUDB6WlRtWU1kUGFoMXhnczlZT0JB?oc=5)** _(Wed, 23 Dec 2026 21:22:41 GMT)_
+- **[Traveling Within the U. S.? Your Baby May Need an Early Measles Shot - WSJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxNR25qaVNZVFo3NkxBZVVydThEUGpVMUhOdzJSTnBqZUFOb2lsMVVudVpydGpBWDRPd1ltVm9nRkt6V2ZzNElGY2NHNGJibERsWUhsdzV1VVllVDZvOG5zRXN4eGEyMG5rX2Y2M19HMGVkNmxoSzh6ckJiWF8tZXhPMjh3NE5KMkZmSXhPV3ZZX2ZQMlk5ZmhDV2ZWLXNfd1NWbFhQbjNKVDF3aU13WXJNSGJR?oc=5)** _(Tue, 22 Dec 2026 20:32:00 GMT)_
+- **[Adult with measles may have exposed others at Richmond ER, hospital - WRIC ABC 8News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVlBJVTdRSkJuRXV6VEF6R1JlbkZfM1k5N0ctWU1mV2xFckdIU1RmaDFya0NOc1RKWFdkZ2ROV1QwbkFjQmVOck8yNDEySkNLZ3VwLTRuUTF6VFdnUGlUWm0xMnlFTGJfWkFZdFNncGpLakhaVkpoM2Jydjctb2VZTHh1MHcxTHU5VVVV0gGQAUFVX3lxTFBGOWRBeWk1cnRWRTVhT1J6LUh2QlNaUlpLYXhwcERSTDNFRFpKNnNuUkM0cy1jSmV5cHZCbThucEJuSmRsd29VTUc5OGJFQ1JqVHVPRmF3dXpHajNmb0ZIeXg2MjkxNUJ2MXNpM2s5bEVsRG96SHRDdnZLRGJwQmtkSlBmTmE0V1NwdWx5MWM2cw?oc=5)** _(Wed, 23 Dec 2026 20:01:50 GMT)_
+- **[Wisconsin child dies from RSV - Channel 3000](https://news.google.com/rss/articles/CBMisgFBVV95cUxOdkRrYkpGLTBIX0Z3SW0yZE1JUV9pNUdQLTVUQkdmNWVvR1J1a19QZXRwOEhLdzFuSWhNbm1qNFp5YlZSYjlESkJCUzBhUno0ZlR5am9YWllQWk5teHZjMkprR0JKVHg3cGhfeFkwLXBWVC1NVXpzRmlxZHhMSjN4Rk5xeTA1ems2aXI0cHAyd19kbzJtcWQzN1lwY3IxRlFVLVcxTFdGX21OWFZyVlR0YVBR?oc=5)** _(Wed, 23 Dec 2026 19:04:00 GMT)_
+
+---
+
 ## Digest Date: 2026-12-23
 
 ### Source: MedPageToday.com - medical news for physicians
