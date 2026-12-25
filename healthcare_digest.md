@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-25
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Families Grieving Ebola Deaths in Congo Wish for a Little Christmas Joy](https://www.medpagetoday.com/infectiousdisease/ebola/124413)** _(Thu, 24 Dec 2026 16:00:00 -0500)_
+- **[AI Chatbots Give Bad Medical Advice After Users Push Back](https://www.medpagetoday.com/practicemanagement/informationtechnology/124416)** _(Thu, 24 Dec 2026 14:00:00 -0500)_
+- **['The Pitt' Season 3: A Look Ahead](https://www.medpagetoday.com/popmedicine/the-pitt/124406)** _(Thu, 24 Dec 2026 10:00:00 -0500)_
+- **[Blood-Carrying Drones, Refrigerated Cars Are Helping Save Crash Victims](https://www.medpagetoday.com/emergencymedicine/emergencymedicine/124375)** _(Thu, 24 Dec 2026 08:00:00 -0500)_
+- **[FDA Will Decide Next Year Whether to Approve the First Psychedelic for Depression](https://www.medpagetoday.com/publichealthpolicy/fdageneral/124420)** _(Wed, 23 Dec 2026 16:57:52 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Fourth child diagnosed with measles in King County in one week - KOMO](https://news.google.com/rss/articles/CBMikgJBVV95cUxPMWU5aWpFekRzMFR5cVhwdTFab3dISi1NZFl1ckVCb21fUy1xVjA2aEJvcGtpdi1SZ3VvQzMtMmVkbHM5UmVIR3BlUlZINk9nNXRQUTNFV0M3bUhuemxPR0xyRUZPblRfLW8xYzlsRTJJYVFxRURQa0hFVW1BTEdIbEFRSTE1ekFKXzhpU1hmWnNMRE9SREJtWUEwVHpicksxdEs3WWhjV09WSjZSU09uVVgwRHZpNzVyV1ZWemhORW9BZ01oS3JaNFZhU2liWnozS0hGeExodk5VV1dkOTF6N2p0czFTLU9XRGZ6SjRsdHBROGZoLXk0dnJJbS1KQjNVdDBfOXBHVDlTbXQyc1BDcUlB?oc=5)** _(Fri, 25 Dec 2026 01:11:29 GMT)_
+- **[New measles exposure location identified in southeast Iowa - WHO13.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNFV5bGt6UTQxZGRFV1h2Y29qNW1vcElNYWxqOVE0TU9qS0tzRF9Zd2kwNFZ5MUtEb3hpZ3BvOTJVWWFPR0t1SFZoVXpKRXozUTVUbTJ5UkhQUE9xRGprT294RVVnWlpLVTd1a2lCbTAwMHlObVUxa3BKTzE2TzY5VVBVUGVIUXJzd19MczkwcEMxaDg0MTBB0gGcAUFVX3lxTE9QN2M3RGdES19FMFZvNWpiU0NGSXJTUVdxaVAyR2FmMjR5NUFqcUpLbDVqMXVqSzhRRFBLalN3X1hvdkhTNFRLaC01X0xTRDVSZHhEcVFsbWQyZk96ZjVJUTY5VFRndmkyVWR1cURvVUxMTVNpazR3RFJYTDlJenlDSEFaRjNCTDMtVkxhYUdoTGg5b1BUSzd3YkV2Vw?oc=5)** _(Thu, 24 Dec 2026 18:59:41 GMT)_
+- **[Abandonment of safe medical advice by large language models under patient resistance - Science | AAAS](https://news.google.com/rss/articles/CBMiYEFVX3lxTE43NFVEQ0VJaVlzU1V6UElqZmZlV3djMzlFZUlEU0NDV3p5YWVFRUNIOTN3a1A4ejc4X1c1WFRLNFBISGRXVjRHTkNjaUR2bGNta19QU0ZkeENycVdRajdxTw?oc=5)** _(Thu, 24 Dec 2026 19:04:39 GMT)_
+- **[‘Highly contagious’ virus sweeps California. CDC has a new plan to stop it - Sacramento Bee](https://news.google.com/rss/articles/CBMibEFVX3lxTE1CSzlVZ2pFb1ZQb0kxVEJqVHFmUGV1Wm5JVllYSXpqdXBiNFM2UXYzdE5xNk1PSS01YVB1LUEzVWh2aXVnSlRWNUlrYzV6U2UySXluVE1QVV9rdzNmcFYwMjdINkFtNUpjMkd0NtIBbEFVX3lxTE14S3ZDS29uWHNROFZqZjQxTGVsLVBxc2lFMGhkZXl3OG9tcWlRZi1JYmpUc1ZYaTBNa0ZieTVBT254dWc2dlJDaXlwUXI3ZWtPcG12bFBCakprZ1UtOWtQTlc1UDlEN21kTjNXdA?oc=5)** _(Wed, 23 Dec 2026 21:09:00 GMT)_
+- **[Doctors say no cause for major concern after CDC issues mpox health advisory - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMimwFBVV95cUxNXzRyZ1dHNXNaVkN1VEJBRi1HbWZZU2pERy1mX3lJcWJsZGNablQ1REhFMGtsR3BkU05XN2pGRFBEWW44eHM4WDdPU2NNbkhlS28tSW1fRW1fN2xNNHotdWNkcDhxWTJrR1l0M1JzYU5hWUdzQkYyR2NiT1dvNFVLN3p5RG9oYlVOSHJpWWlNUzZZTVhZWUZ2UGVpc9IBoAFBVV95cUxNeEl3UGRNN0xKSjRkaWNhQjVOcTNpWkZ4Ukg3TEFwcWRTYnJ5S0JnZnM1amlaYU5leWJjZUJJbUl0TzhSM2lzMlhiQnJSS3N5U3Y4VDJZQUdtZXBfQk53OEJYTG9ValJyeDlGRHVGeU9IeEVCOU9rUGhZNEszWkRhbzVzazVCeHpzeEtoUDB6WlRtWU1kUGFoMXhnczlZT0JB?oc=5)** _(Wed, 23 Dec 2026 21:22:41 GMT)_
+
+---
+
 ## Digest Date: 2026-12-24
 
 ### Source: MedPageToday.com - medical news for physicians
