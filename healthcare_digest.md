@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-26
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Families Grieving Ebola Deaths in Congo Wish for a Little Christmas Joy](https://www.medpagetoday.com/infectiousdisease/ebola/124413)** _(Thu, 24 Dec 2026 16:00:00 -0500)_
+- **[AI Chatbots Give Bad Medical Advice After Users Push Back](https://www.medpagetoday.com/practicemanagement/informationtechnology/124416)** _(Thu, 24 Dec 2026 14:00:00 -0500)_
+- **['The Pitt' Season 3: A Look Ahead](https://www.medpagetoday.com/popmedicine/the-pitt/124406)** _(Thu, 24 Dec 2026 10:00:00 -0500)_
+- **[Blood-Carrying Drones, Refrigerated Cars Are Helping Save Crash Victims](https://www.medpagetoday.com/emergencymedicine/emergencymedicine/124375)** _(Thu, 24 Dec 2026 08:00:00 -0500)_
+- **[FDA Will Decide Next Year Whether to Approve the First Psychedelic for Depression](https://www.medpagetoday.com/publichealthpolicy/fdageneral/124420)** _(Wed, 23 Dec 2026 16:57:52 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Abandonment of safe medical advice by large language models under patient resistance - Science | AAAS](https://news.google.com/rss/articles/CBMiYEFVX3lxTE43NFVEQ0VJaVlzU1V6UElqZmZlV3djMzlFZUlEU0NDV3p5YWVFRUNIOTN3a1A4ejc4X1c1WFRLNFBISGRXVjRHTkNjaUR2bGNta19QU0ZkeENycVdRajdxTw?oc=5)** _(Thu, 24 Dec 2026 19:04:39 GMT)_
+- **[C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status - The New York Times](https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVNZRGYtbEtnU1Z4aHFtSm1SZUtQTFR4Z2JhX3oxamEzcFJoWEY2TnFzZjFwajFrTnczbDhoSURnTG5KWFNUVXJUUUxTSHNBZEx1VmNvNDViUk9Zb0Y2bFZOQVdKMW1MYkpIQUhXRzZVY3JZY0hxTHJHOG5mT2V6WQ?oc=5)** _(Tue, 22 Dec 2026 16:09:59 GMT)_
+- **[Fourth child diagnosed with measles in King County in one week - KOMO](https://news.google.com/rss/articles/CBMikgJBVV95cUxPMWU5aWpFekRzMFR5cVhwdTFab3dISi1NZFl1ckVCb21fUy1xVjA2aEJvcGtpdi1SZ3VvQzMtMmVkbHM5UmVIR3BlUlZINk9nNXRQUTNFV0M3bUhuemxPR0xyRUZPblRfLW8xYzlsRTJJYVFxRURQa0hFVW1BTEdIbEFRSTE1ekFKXzhpU1hmWnNMRE9SREJtWUEwVHpicksxdEs3WWhjV09WSjZSU09uVVgwRHZpNzVyV1ZWemhORW9BZ01oS3JaNFZhU2liWnozS0hGeExodk5VV1dkOTF6N2p0czFTLU9XRGZ6SjRsdHBROGZoLXk0dnJJbS1KQjNVdDBfOXBHVDlTbXQyc1BDcUlB?oc=5)** _(Fri, 25 Dec 2026 01:11:29 GMT)_
+- **[New measles exposure location identified in southeast Iowa - WHO13.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNFV5bGt6UTQxZGRFV1h2Y29qNW1vcElNYWxqOVE0TU9qS0tzRF9Zd2kwNFZ5MUtEb3hpZ3BvOTJVWWFPR0t1SFZoVXpKRXozUTVUbTJ5UkhQUE9xRGprT294RVVnWlpLVTd1a2lCbTAwMHlObVUxa3BKTzE2TzY5VVBVUGVIUXJzd19MczkwcEMxaDg0MTBB0gGcAUFVX3lxTE9QN2M3RGdES19FMFZvNWpiU0NGSXJTUVdxaVAyR2FmMjR5NUFqcUpLbDVqMXVqSzhRRFBLalN3X1hvdkhTNFRLaC01X0xTRDVSZHhEcVFsbWQyZk96ZjVJUTY5VFRndmkyVWR1cURvVUxMTVNpazR3RFJYTDlJenlDSEFaRjNCTDMtVkxhYUdoTGg5b1BUSzd3YkV2Vw?oc=5)** _(Thu, 24 Dec 2026 18:59:41 GMT)_
+- **[Rising flu, COVID cases put a damper on holiday celebrations - KOLD](https://news.google.com/rss/articles/CBMikAFBVV95cUxNekRQblRndF9ZS3pIcS1EVnRXdjhOYTRkSWlhV19iYjFVRDQwRzQzNFRCMjNnRy0tc1hfYUtTZzF0bHUtNFAtVlhEaFVlRjBuT2RSa29HSjNBWWFuOS1ZcFZkenlvbE9keVJyRGVPZDVQR3VfOWc1R0p2dG1UNVlCRVNQRTJRWFFiQ2RzZ1JRN0rSAaQBQVVfeXFMTlRFeGZ2WDlqVEJiTFQya25STFpBZy02bHlKUG1hMy1pQ1pqQnZmb3N0ZkljT1VaXzRmV2Z1NGVMU0R0MFAxRjM3VXZXNi1qR2hVWEItNGlYS0tvSUlfVFUza3FJbDVnRGRRMFBZbENnTHF4Tk83Z010QjZxemJKMTRGZHFvRnpSZUQ2bS1heUVEU0pFT2paLUo3eUJRVkpxam9SM3U?oc=5)** _(Fri, 25 Dec 2026 01:30:00 GMT)_
+
+---
+
 ## Digest Date: 2026-12-25
 
 ### Source: MedPageToday.com - medical news for physicians
