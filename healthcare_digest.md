@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-27
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Germ-on-Germ Warfare Is Saving a Man's Leg From Amputation](https://www.medpagetoday.com/infectiousdisease/generalinfectiousdisease/124371)** _(Sat, 26 Dec 2026 16:00:00 -0500)_
+- **[Randomized Controlled 'Trails'; Santa's Statistics Failure](https://www.medpagetoday.com/podcasts/healthwatch/124419)** _(Sat, 26 Dec 2026 14:00:00 -0500)_
+- **[The Failed Execution of Christa Pike: A Year-End Reckoning](https://www.medpagetoday.com/opinion/unchartedterritory/124395)** _(Sat, 26 Dec 2026 10:00:00 -0500)_
+- **[Families Grieving Ebola Deaths in Congo Wish for a Little Christmas Joy](https://www.medpagetoday.com/infectiousdisease/ebola/124413)** _(Thu, 24 Dec 2026 16:00:00 -0500)_
+- **[AI Chatbots Give Bad Medical Advice After Users Push Back](https://www.medpagetoday.com/practicemanagement/informationtechnology/124416)** _(Thu, 24 Dec 2026 14:00:00 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Illinois man, 23, dies after contracting rare Powassan virus from a single tick bite - Fox News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQVkxaaFp1Zk1tRG9tNzFfVDliYmJqSDI3REVfN0p0N0lSRkNMNFBiQzFEZUFEQmxwRDlQLUNqNXJYd3FDelJSdVFhTHptVTZkaF93cFNGeXRYZk4zZFFfei0zZUtGVFZSQlR4cFE4NlVPVlRqOUVJaWJYXzZkaTY4eTlSUmZIRXNSeXRfRGNNX0xfQkF1NEhFcXY4R0otVXlzN2fSAacBQVVfeXFMTl9TdjAwNThRVlBDS19WVndQbFNGOHNTcDF5TXJjSUhvWWsyWDFySnlZZ2ZKRVByNlMxV2dvR3NiS1lrNnVKb2pVdE8xeHczbUhTdXp0cFBOOFlBUmZZOTFVYUFCU1BjTWR2a19Sb0o3TWIwc2FnWnJlZDNxSU1pRnNrVnlONEpUdGRkalVoLUpOQVhhb1FjXzRMbWgwNURwUGxWbWVEVDg?oc=5)** _(Sun, 27 Dec 2026 02:11:01 GMT)_
+- **[Study finds AI chatbots abandon safe medical advice when users push back - TechCrunch](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXNiYXJfNU13bms4cFZxMzd4RGFDd0tMNmdJZm16dlBwVUl0OTVyaGNMbUY1Y0tiZGdlNGhFLUpwcU10UjRjazdWOVJ1X1ZnVzRJS1ZyWnF4OFZEbnYtZWdzdlIxeEtFUHlTVWpjcTdvamdfTzNQMTZxQS1rRklQTzU1VnF5RDRHX0xTSHpzaUVFM1JxdWt1WmpBRWR5Qk9GTEhzdTUxRXBXd3M?oc=5)** _(Sat, 26 Dec 2026 18:25:12 GMT)_
+- **[CDC announces new measles strategy, local doctor warns of virus - WKBN.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQR25LbW1WY2JwVFV0a3dkeFR5VE5xclZET0V1QkR5bDNoRUFZRmNGX1lmSkprQWlJVndWLTZHbFdvRXZLM3Rkd1hqUFlrVUlJT18zTEt3cGJFR2lINU55MmJNelRILUZManEwRUtZNmRuOUtoNHgyemxTZTF2V2JGVmFQVjY2enlXU0lnTjZLYXp6SHpHTjRBTlJZSmtuTDRnNVHSAacBQVVfeXFMUDhQWXVvbUZoUEVYVklRd1ZDMlBLYUVpeHhtZWJlX1RMRHFISDctR0NtcEg1b2YxbDlhMkI1UERGVm5ia1VGTk5Ld2xaV1Z3SGNBMU9GRV90c0kwN0gwSVRxbkJtZGNhNjVIak1BYkRTMm1XalhKUVhrNTNEazYtUUxtZTZEakxyUkRGaEYya3BaVkVEdFA0czA5R0h2SVctWHk2a1BUUms?oc=5)** _(Sat, 26 Dec 2026 21:29:10 GMT)_
+- **[Americans more likely to die of heart attacks on 3 key dates — especially around the holidays - New York Post](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdm9RS3hiYllPdHNLOG52VVc5azM3RU90akFrVWRSSVg5bUM1ZjFwRnlNU3JGbHBIbVBCeXduNmRRcU1DSmJTSzJOb0ZaR3BiQzZfeXFLUnlxaTJXcXFjN09fcjF6QXZQSnVYRjNCRHBVUUdZNXJ2LTJpdnZsZVFnODVJVFF5NDVyQkExaGVESXBRXzhlaUxHNVBJT3QyMUI2QUJZRk5IcmtCb2Z4VVBUNWt6eUtadFRLckx2Z1p5dWllOUZ4dU1HZw?oc=5)** _(Sat, 26 Dec 2026 18:35:00 GMT)_
+- **[Can Diet Weaken, or Strengthen, Mental Health? - The New York Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5)** _(Sat, 26 Dec 2026 10:00:34 GMT)_
+
+---
+
 ## Digest Date: 2026-12-26
 
 ### Source: MedPageToday.com - medical news for physicians
