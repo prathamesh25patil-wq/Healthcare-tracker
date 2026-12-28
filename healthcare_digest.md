@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-28
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Kate Middleton's Remission: 2-Year Mark Is Promising Sign, Oncologists Say](https://www.medpagetoday.com/hematologyoncology/othercancers/124421)** _(Mon, 28 Dec 2026 09:00:00 -0500)_
+- **[Lipid Guideline, Not 1 Year Old, Already Eyed for Another Update?](https://www.medpagetoday.com/cardiology/dyslipidemia/124415)** _(Sun, 27 Dec 2026 12:00:00 -0500)_
+- **[Medicine Still Runs on Humans](https://www.medpagetoday.com/opinion/second-opinions/124397)** _(Sun, 27 Dec 2026 10:00:00 -0500)_
+- **[Germ-on-Germ Warfare Is Saving a Man's Leg From Amputation](https://www.medpagetoday.com/infectiousdisease/generalinfectiousdisease/124371)** _(Sat, 26 Dec 2026 16:00:00 -0500)_
+- **[Randomized Controlled 'Trails'; Santa's Statistics Failure](https://www.medpagetoday.com/podcasts/healthwatch/124419)** _(Sat, 26 Dec 2026 14:00:00 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[You aren’t imagining it - toxic friends and family really do make you age faster - BBC](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTjhCZWFBM0VtQVhVSXVfY2JrMFFtUHA2OGsyVzVIa2U3QWFNcTl6QVkyekEtTnlEQ3Z5ampGWV9leHpqb0NVZVI1SkxPMVVXLTBLS0ZlX0JZUUw0aUEySjk2TjVRaFZ5bDI1S0dUWHUwVkRKdExxdjNkY1I5cGtXVW9tTHdjZTZmMlNjLXJB?oc=5)** _(Mon, 28 Dec 2026 10:00:00 GMT)_
+- **[CDC announces new measles strategy, local doctor warns of virus - WKBN.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxQR25LbW1WY2JwVFV0a3dkeFR5VE5xclZET0V1QkR5bDNoRUFZRmNGX1lmSkprQWlJVndWLTZHbFdvRXZLM3Rkd1hqUFlrVUlJT18zTEt3cGJFR2lINU55MmJNelRILUZManEwRUtZNmRuOUtoNHgyemxTZTF2V2JGVmFQVjY2enlXU0lnTjZLYXp6SHpHTjRBTlJZSmtuTDRnNVHSAacBQVVfeXFMUDhQWXVvbUZoUEVYVklRd1ZDMlBLYUVpeHhtZWJlX1RMRHFISDctR0NtcEg1b2YxbDlhMkI1UERGVm5ia1VGTk5Ld2xaV1Z3SGNBMU9GRV90c0kwN0gwSVRxbkJtZGNhNjVIak1BYkRTMm1XalhKUVhrNTNEazYtUUxtZTZEakxyUkRGaEYya3BaVkVEdFA0czA5R0h2SVctWHk2a1BUUms?oc=5)** _(Sat, 26 Dec 2026 21:29:10 GMT)_
+- **[Weight-loss drugs could slow ageing process, say scientists - The Guardian](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYUJpR01vYVl2NVh4XzdjcEYwUlZicWI5dFc5UDR0YnEzQXpwRTV4dVlhOTV4QlNtN0kyakFVMnhoRHFPcnM2VDdLclB2cmk2cWRPN3VWeTcxYm9kSmlZeTZHMlhfX0dRbGFIMldnelA1Z281a2NYTG9aMDU1TzVsV2d1akVrSVpWMWtidWZVQzR5SWlrTTU0VjVNOTFhYy11Zkc0NkpLV0RWZw?oc=5)** _(Mon, 28 Dec 2026 13:35:00 GMT)_
+- **[Common medications could quietly trigger a stroke-causing heart condition, experts warn - Fox News](https://news.google.com/rss/articles/CBMitgFBVV95cUxQNzFnbGdlbm5CdmpmNTdkVFNKelpWRDhxTEhleGxFazVuZGlTanRjMzJBSGxMb3l6S0R4c0dHcDF1aGduaW9lbzZnQjNoaF8xSkdvRWE5R0p4b3VBVEhTeXBxemZXQ0NlNVQ5bl9PUjh4VzVCOWZNWU95WXZ4T0k3LWZ0amRmU2Q5UnZIb0RrbEdSVmV0bTMzQWZBb05tNHYxczNlQmFSYjV6Z01ENnJlbGJLU3d1d9IBuwFBVV95cUxORXJrMkxfTm9DX3dTUGFOaWRIcTdSY1JUbWJsUWo2RUtMdU1WV01MNnNPUXRDbjVxYzlKSk1uamdReXl6T3V0X29yOGVDeEs0c1NGSDNfX3o0eUNQaTdreWczZWR1cXdQWUxZY093bU5uV1hvZmVtbFpmcWs2QVB4VFZ1Y2liMjR4bGJEV0R1R2VHWW5tVWdvMklwN3M2WnZ4NGpmS3IzeHlGXzVMakt5S2ZEVGFCcFJEOVVF?oc=5)** _(Sun, 27 Dec 2026 17:10:10 GMT)_
+- **[Cancer survival hits 70% as expert spotlights 5 shifts coming in 2027 - Fox News](https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0xxWHlYTE10ckI4Qi12QlRESUZxNE52X05Lb0tWU3dtN3BqVHRhNFFYd1p1ODljeGVvbGJyLVhGRS04c2dtU09SbHhUR2hKczdkSHh1U25jOXhuY0dOZ0lZeVJaeFRVWDRBOFZrcHJLNG50cnpfbVBEbElVRXBDM2dnTVVTYjRMQmhBbGdWTjBsWnBYNTJybdIBngFBVV95cUxPT29JNUFxZVdOR3p0RnRzczYxdUJRbHotc1l0cHBkRTNqZUhleTEzcng2UHoyMUVuN3NvRm5lMVRxa1FOYVVaa2xDY19meFp2bmNPaDhwbXVScmdFdGRtUkJFYXRXUmszWGJzOV9xWlhrT1NCVnBleGQtem41MW4zaEFVako5bXBtdU5Lblc4cVpoQVJQSmYweXJsa2lTZw?oc=5)** _(Mon, 28 Dec 2026 12:00:19 GMT)_
+
+---
+
 ## Digest Date: 2026-12-27
 
 ### Source: MedPageToday.com - medical news for physicians
