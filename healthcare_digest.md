@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-29
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Endoscopists' Adenoma Detection Rate Tied to Lower CRC Incidence](https://www.medpagetoday.com/hematologyoncology/coloncancer/124440)** _(Mon, 28 Dec 2026 17:20:25 -0500)_
+- **[Radiographic Shoulder OA: Does It Mean Anything?](https://www.medpagetoday.com/rheumatology/arthritis/124433)** _(Mon, 28 Dec 2026 17:00:00 -0500)_
+- **[Despite Myeloma Advances, Major Treatment Gaps Remain](https://www.medpagetoday.com/meetingcoverage/ashroundtablemm/124439)** _(Mon, 28 Dec 2026 16:34:00 -0500)_
+- **[Use of Newer CKD Therapies Rising, While RAS Inhibitors Lose Steam](https://www.medpagetoday.com/nephrology/generalnephrology/124438)** _(Mon, 28 Dec 2026 16:19:27 -0500)_
+- **[GLP-1 Drugs Linked to New-Onset Muscle Disease](https://www.medpagetoday.com/neurology/generalneurology/124432)** _(Mon, 28 Dec 2026 14:13:14 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Fifth child diagnosed with measles in King County in the last two weeks - KOMO](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPam40YXg2X2t3ZS1zWnQ0SXZHRzlsQThWMVFZdU82R2VSUzMwNTBmb0ZIck9NS09iSmcxMElHeWNROWxpQkppX3hjc09rNS16VFVHX29FNDltT1o1d3dnM3cwZEwzZzNva2ZXX093MmhXc2ZVc2dqV01nY1pmbHhoWE1PM1k4cnJNSmo5UGt2S1hua0FOVjEtWWV2MVFlamozRkNSMTZheEU3U3ktQVFlelRhNmcxOVdaTU9mOGJiMGMtSlhWRi1vM2VRMFJyRk96X0lTOWp3cXp4Tk0xUjFkS1J4cXctRXpCMHV6cFA5c3pERUE?oc=5)** _(Mon, 28 Dec 2026 22:22:50 GMT)_
+- **[What 2026 revealed about the big benefits of a little bit of exercise - The Washington Post](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcm1CREx4TW9OM2lUUkZneGhVOFRGOU9ObVpqd2RBVkdReDUyR3M5VlpqNDBUVVF6Y0ZhSWxBeGhqenpEX3NyZFNBMURhdjY2OXJYUG16VF84UGRhOVp2VGpmdlhKTXRZbGVITEVjNWZ4R0JqaE0yRWVQTUNQS0hWLUo1RU14MS1Ta2pUV1U5N19fSkE0Tzd0bUg3VFk0U01qdExvaXJpbG9PTDQtdzhpd3lVQW0?oc=5)** _(Tue, 29 Dec 2026 14:02:17 GMT)_
+- **[Cancer survival hits 70% as expert spotlights 5 shifts coming in 2027 - New York Post](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM2daMk5CU2xRUXFFZTAtaHBvN0dXeVgyNFJSUHNVWDUyM2hLc0pKZmlFNm5lS21sb3k4a09FY3Eza25Tc2ZKVlJCOXRFZ1VxMUQzV0NMZUlPTUZNM2JWek1Ld1YydnIyakhwak54SmRZbGJ5dHc4Z2Z5MDdEWmFrWFlidHh3TzJXUGlwMTBrTVcweDMwLTVYSjF5QXdUR0VpQ3JrNTliOVRwUQ?oc=5)** _(Tue, 29 Dec 2026 00:20:00 GMT)_
+- **[‘Tripledemic’ expected in Tennessee after holiday gatherings, health experts say - WKRN News 2](https://news.google.com/rss/articles/CBMijwFBVV95cUxQWnA2XzVEZ2dNcXM5Um1ibDNSdmtaVTBCZTRvRWRUQnh6dXprelRvYmJyMk9jZm80MFRvakM3clo4YkRlQmVfRlpHSUhaRi1tNXFOWmpaVU1STzVxemg3cjU4RXZ3d3pHQnRlRTIyZTl2NVBFd2h3b1g0Ym1WLVEzblNQYlIxQ1lmZERuYnRNONIBlAFBVV95cUxQbnd3R2VQTFRHODV1UFlic2IwMUlhM1JiV3FKV3NLTkplZzlTS0FFNWN6a0Rna3ktS19ra3RZeEZtakFLakFncVpxYUQ5V21Md0VUWnlXZFVaMzczM211YmhpeUQ3SFRDVzVoLWhRWW5zUks1NUxac3JiTXppc1gwbmh1TmtldW5hZmpGX1VyQjVONmlz?oc=5)** _(Tue, 29 Dec 2026 00:04:54 GMT)_
+- **[Could a popular 1990s party drug help treat long COVID? What researchers are exploring - Cleveland.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRVlVSEQ5UjNSdk1RQXA0NFc1NmRqa0xHbWpLN3VLX0ZpN2RQZHRoM3N0cUdTTDQ5elpvcHliaU9zNjlPT0VoMENtTndTMXh2YnppZDhCQWlBckhSNlpoaHVHRWdRYVdiel82SjVIQ0RfeXNwOVJRMld3ejUzSXZBU3ZBRktOTGIwQm5mV19qdzNBMk4tZ0hyVzdtSThlQzVxSDVmWGNIZmg0d0hkcVNxY1lkZDlaMmJrcjE2bktwdGRpR1hTVHhjQdIB3AFBVV95cUxQUkJiOGRlMjRsQ3ROVHZoZURlVEsxaUk4b0owMlBuOFZsN1BIVW04SmtaM1Zod0RzZ0FHQkwzZUxpY2Nsc201djdESHdnMFlNREp3TnN1VUthdVFKaGxjSFExZ2ZBSnNDYl9odDRKclNRM2FTWnpGVXhjTVRxNVFwVktpc3lDNU55NFlGdnR5OVA5emdLSmdTLTdmT0xqWEVLZERxZzZ2bFpSVXVOMkJwMFJpdTg0Q1NjTUt2ZXBRem85bDRqT19jeHhNaDFhWkw1OUsyeTR6cDJKVFJV?oc=5)** _(Tue, 29 Dec 2026 08:00:00 GMT)_
+
+---
+
 ## Digest Date: 2026-12-28
 
 ### Source: MedPageToday.com - medical news for physicians
