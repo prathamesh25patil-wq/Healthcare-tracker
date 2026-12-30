@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-30
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Rheumatoid Arthritis: Targeted Therapies Not Created Equal for Infection Risk](https://www.medpagetoday.com/rheumatology/arthritis/124454)** _(Tue, 29 Dec 2026 17:22:00 -0500)_
+- **[Study Questions How GLP-1 Microdosing Is Sold to Consumers](https://www.medpagetoday.com/glp-1/glp-1/124453)** _(Tue, 29 Dec 2026 17:19:32 -0500)_
+- **[A Horrible, No Good, Very Early Flu Season](https://www.medpagetoday.com/opinion/second-opinions/124452)** _(Tue, 29 Dec 2026 16:52:11 -0500)_
+- **[Nearly 4 in 10 Americans Still Have Metabolic Syndrome](https://www.medpagetoday.com/cardiology/metabolicsyndrome/124451)** _(Tue, 29 Dec 2026 16:30:06 -0500)_
+- **[HCM Guideline Under Fire; Afib After PFO Closure; First Chimpanzee Pacemaker](https://www.medpagetoday.com/cardiology/generalcardiology/124449)** _(Tue, 29 Dec 2026 14:24:27 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[One woman’s unlikely tool to fight measles among the Amish: A coloring book - The Washington Post](https://news.google.com/rss/articles/CBMitAFBVV95cUxNWDlHNnNiUGNSZFdNbU5SOFBtNWNfVmI0YW5qS1NJaHpHYnBxVUZsM0lEbTN3NklRaHhqTFBsMzRnNjVoRHdRQzU4bXlxbk42ZC1aTXo2eURKMDIwNFlIVllTTm4xX1ZXSWUwSnB2WkNxVGl5T1B0cnRQd0RCRGRUVDFvTlhKbFdjZ1lZTHdDdWpYOEJkVVJGcE1YUTFMNmhZd2VEZGRkazhvdm1RYXYzTTFvd1E?oc=5)** _(Wed, 30 Dec 2026 13:02:01 GMT)_
+- **[Weight-loss drugs linked to rare health risk. What a new study reveals - LehighValleyLive.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxOR0dHZzI5RVZwWDM4SDNHaDZIQWdjNWFma2E4Wk9OZl9jcFlNQUZKbnJKZEtON09yOG1MMjJmNHhmMU1NYi1yM3hJbVZ4LUNhU3B2T181R1hOcF9Kcld0blNvdXl5ejFDRU1PTGt0ZmxuaXpGNmowVktPZmd3bEtUdjd3NW1TUUpkWktLS1BjRkdZdnFjdk43U19DSzJWTHZFQXRpQ0lNR041cURLWWtCdzVnWlFQSnhFbERoaA?oc=5)** _(Mon, 28 Dec 2026 18:57:00 GMT)_
+- **[Triangle doctors concerned over rising number of flu and COVID hospitalizations - WRAL](https://news.google.com/rss/articles/CBMihwFBVV95cUxPcDFHMGtYVDczUjNnWVFvWjZ3OFZoX29CTndIS05WcDN6aGEtcWViTnNSUkZFTi1KTEQ4cDBFaFFZeWljTlZzWDV6SHRDcVI4Ymc1cHB4Rmp4aEgwYk5Ja1VLMFZjbkxuSFNXbGl6emRMNVJHLWlYbGpKLWtVMnd4QnFnbFdrMU0?oc=5)** _(Wed, 30 Dec 2026 11:00:33 GMT)_
+- **[Measles surges toward 10,000 US cases - AP News](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVEc3LWNHa1kwcmFBUXpvaHdqaXU5SURRb0x6Sk1VOTBaSEw2Qm1mRDVCMTNHOWxuTUZsNndyY3pZX0dPVlNfd0dtako2OTUwRkdFVVh4NERSWUpfSzYza09mWkYwcnF5akctVFZGMEM2M3AyOHBNT3h0WHBXYlVGZ0ppZ1NfT0JMRDkwWDF2OWMtcUhFcmpBZ1RVZw?oc=5)** _(Tue, 29 Dec 2026 22:16:00 GMT)_
+- **[Allen County breaks 100 measles cases - WANE 15](https://news.google.com/rss/articles/CBMie0FVX3lxTFBsMkY4VGtOcEdjTV9FWjdMVGIwRFZpZlkydGt4MnRHVy10M0JFYjBIOGhiVEFBR0xIRnFxbUtndnMyejhjd1RkNl9sbGlOT0J6SzI5blRCY2JTLW1QMDNXY3EtNGMzYmlZSnpqWGlfb3N4TS1sVFdJVzJENNIBgAFBVV95cUxPZk8yQnRoamlqQ01iU3BoZjZlbTNGLUdiVnJLYU5CQ3pHQWkzOFBZd0lYQ1BHalJISWlLalFHek96U3NEUHRNcWdhWHRuY09aUm5SZXMySVlRQzZSZnQxTi0tZmFsZGtzeVpGbXpZOURPcGgyZ1otQVByZ09ZVzg3SQ?oc=5)** _(Tue, 29 Dec 2026 00:33:31 GMT)_
+
+---
+
 ## Digest Date: 2026-12-29
 
 ### Source: MedPageToday.com - medical news for physicians
