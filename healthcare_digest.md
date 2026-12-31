@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2026-12-31
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[No New Psychiatric Exam for Lindsay Clancy Before Murder Retrial, Judge Says](https://www.medpagetoday.com/nursing/nursing/124474)** _(Wed, 30 Dec 2026 16:48:49 -0500)_
+- **[Menopause Hormone Therapy Boomed, and Ran Short, After FDA Warning Overhaul](https://www.medpagetoday.com/obgyn/hrt/124471)** _(Wed, 30 Dec 2026 14:45:59 -0500)_
+- **[Quiz Time: How Well Do You Know 'The Pitt'?](https://www.medpagetoday.com/popmedicine/the-pitt/124469)** _(Wed, 30 Dec 2026 13:59:30 -0500)_
+- **[Ask Your Doctor: How Prescription Drug Ads Took Over the U.S. Airwaves](https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124470)** _(Wed, 30 Dec 2026 13:56:01 -0500)_
+- **[Consumer Sleep Tracking Wearables Disappoint on Determining Sleep Phases](https://www.medpagetoday.com/pulmonology/sleepdisorders/124468)** _(Wed, 30 Dec 2026 13:38:34 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Rates of respiratory viruses are high, but there's no "mystery illness" this winter, doctors say - CBS News](https://news.google.com/rss/articles/CBMiekFVX3lxTE5NUjVsNktQdFZsUU43RW50QVo2aUExb1BmcUhVSVNmN01KWDJBTFJyYlVmR0F3ME9xUV90LVdzS1ZPa3hVRV9KUTJ3Q0YxQzNwaVBGRW95UFJiWjdjcm5vczdiMlZaQzBuQ1ZqZGZLRTV5dzlySXZOM2pn?oc=5)** _(Wed, 30 Dec 2026 19:02:00 GMT)_
+- **[Super Shot building trust with Amish community as Allen County ranks #1 in measles cases - WANE 15](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZDZGQmozM0MyQi1hSDJvMU9CM3B1TGlGNWMwZ0NfdUFsM21xN0NVT2o2Z2xzYXNpSkRjRXktN3dtVldQdHNaemktUV84eWpUVVdGLTJnc0xOMDFoaWxGRFlwR2N1T0M4NEE3WTFIaDJzVmF5Q0M3YVN2MFE5YzlZa3lfbGFxc3Nnc3ozR0xVSV9iZldEUXlqbUhNenBNNDgzd3RJNkVzSnYydkFYVFhfY25tZk7SAboBQVVfeXFMTlRzNzZXSk9lVzBpQ0tNRU9EczlRMUR3VnpLT21UNDE5aTBnQkthLVd0STV4VWlBUzg1b1FFSFpaZDZvdUhzWW1zN21xN3RXUy1CTmp5a1VaRWVvNHI2RVNpblk1S05ZcVZLN3Nsd2Jfd1c2SVFpRmFhemhrd01KWUJ6eGFGWkZaUzZRU25iUWM1Y29jVDZRRzIzZHdFNXVjQzFtTTh1c003SDMzWFNzWldONmQ2VWM1R3NR?oc=5)** _(Thu, 31 Dec 2026 01:00:49 GMT)_
+- **[Two-thirds of US states reporting high flu activity, CDC data shows - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbWRQZDlsbDcyMHhUaHJPN0Y2TTdmSXN4Uk1sRkFQVDhNRWxQbFpGa1drNUhGdlNlSko2RmN5bDNBUGlEeVc4NER4T2JNc2h5S1FJNUNKS21YRE5KaXBkeF96TEhKaUVjSF9mTDRkWXhIZEo5cUJBQTMtbm83X2VwYnNiN3R4ZGhCRHJOWGxaVVh5X1JzU1FpNGVR0gGfAUFVX3lxTFBVUFB2UlRwTDBnWWJCQUJQcHBVTWlzY1ZYZUJ2QW9ObUNUVDFJUGllZE9iSDduZWN1M2RQS3JvQlBjY0ZkZ1lIUHB6VUphYktEQllIVTlVNjZ6QnRXb01Nc2x0N1NBSjN2N083WFI2MjFjRmg5VkVYZmE4TGNtWHNWSDBBY3AzQVRrM0dJczVUZ0hlUHVULVNFQUNqN2FrVQ?oc=5)** _(Wed, 30 Dec 2026 16:32:04 GMT)_
+- **[Wisconsin's measles outbreak continues to surge; more than 3,000 cases now reported this year - MPR News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWGlVMmlhZHBMX2RQekNhemZpNmdreWU5c3RhN1hmaVBlWlY0NVRtWFJZWXZodFowVGQ5N2lNcEllYjJES05pNFNNcWRKNDk4ZHBxMVhzdGxWblFIT05JRXFsMnRZekVnTDJNdVNncXM5MU1GdVpTb2g4VzRUdmxXcUlZbUpBTV9sQUJCSlRoMGtTV1lvRE5ucHd1VF9LYTVyU2VyWWo3ODhPVjNUMnBHNEdGeUR4bFJvUGZSVk0wYzE?oc=5)** _(Tue, 29 Dec 2026 21:57:00 GMT)_
+- **[NCDHHS: Child in Charlotte area tests positive for measles after international travel - WRAL](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOWpJcFRjeTd6cGtiMFA2M0Q3QnpiMTRWbnF0MGNTM19yeTVNUGhfaDh6ZEZOUWVQY04wVkFGZVZaRDhNcjNfVjZCcEwtUTBfYU5mamFYY0Q3T0hkOU9qX0Vzdld5RTJlb0NYZ0oyUHltdVRVTF9fZV9iTkRSMjc5dFhHQU5SNGhRTHhyU1hrX19IVjE4ZkNCV29zZXFRSjdPTVB0akRZN3BSQmRFTzZqeFRn?oc=5)** _(Wed, 30 Dec 2026 22:25:27 GMT)_
+
+---
+
 ## Digest Date: 2026-12-30
 
 ### Source: MedPageToday.com - medical news for physicians
