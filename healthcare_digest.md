@@ -1,5 +1,25 @@
 # Automated Healthcare Trends Archive
 
+## Digest Date: 2027-01-02
+
+### Source: MedPageToday.com - medical news for physicians
+
+- **[Brain Tumor May Mimic Menopause; A Year For Cancer Vaccines; What to Watch in 2027](https://www.medpagetoday.com/hematologyoncology/othercancers/124487)** _(Thu, 31 Dec 2026 15:19:59 -0500)_
+- **[The Multi-Cancer Detection Blood Test's Long Path to Approval](https://www.medpagetoday.com/hematologyoncology/othercancers/124486)** _(Thu, 31 Dec 2026 15:05:16 -0500)_
+- **[No Getting Around Biopsy to Assess Proliferative Lupus Nephritis](https://www.medpagetoday.com/rheumatology/lupus/124485)** _(Thu, 31 Dec 2026 14:43:41 -0500)_
+- **[Will Measles Ever Become a Memory?](https://www.medpagetoday.com/opinion/parasites-and-plagues/124481)** _(Thu, 31 Dec 2026 11:49:01 -0500)_
+- **[How Well Do You Know the Top Health Stories of 2026?](https://www.medpagetoday.com/quizzes/news-quiz/124479)** _(Thu, 31 Dec 2026 11:20:03 -0500)_
+
+### Source: Health - Latest - Google News
+
+- **[Super Shot building trust with Amish community as Allen County ranks #1 in measles cases - WANE 15](https://news.google.com/rss/articles/CBMitAFBVV95cUxPZDZGQmozM0MyQi1hSDJvMU9CM3B1TGlGNWMwZ0NfdUFsM21xN0NVT2o2Z2xzYXNpSkRjRXktN3dtVldQdHNaemktUV84eWpUVVdGLTJnc0xOMDFoaWxGRFlwR2N1T0M4NEE3WTFIaDJzVmF5Q0M3YVN2MFE5YzlZa3lfbGFxc3Nnc3ozR0xVSV9iZldEUXlqbUhNenBNNDgzd3RJNkVzSnYydkFYVFhfY25tZk7SAboBQVVfeXFMTlRzNzZXSk9lVzBpQ0tNRU9EczlRMUR3VnpLT21UNDE5aTBnQkthLVd0STV4VWlBUzg1b1FFSFpaZDZvdUhzWW1zN21xN3RXUy1CTmp5a1VaRWVvNHI2RVNpblk1S05ZcVZLN3Nsd2Jfd1c2SVFpRmFhemhrd01KWUJ6eGFGWkZaUzZRU25iUWM1Y29jVDZRRzIzZHdFNXVjQzFtTTh1c003SDMzWFNzWldONmQ2VWM1R3NR?oc=5)** _(Thu, 31 Dec 2026 01:00:49 GMT)_
+- **[2-Year-Old Girl Dies Days Before Christmas After Coming Down with What Her Family Thought Was a Cold - Yahoo](https://news.google.com/rss/articles/CBMif0FVX3lxTFBLYWRfR1RBNzA3dkVJekcyS0pWdGdubVJjY05NTTZsR2E5Y05Uai1jZ3lTMUhDMWh1OHBpam5JeFhwMzVCZVFDVEhQTFY2aFZkcThrSEJkRlI1LVVCSTFZMzdFa0xITDhvMnlMR0hnTTJ4cHQ2c29Ed1ExbzFXcEU?oc=5)** _(Sat, 02 Jan 2027 00:15:00 GMT)_
+- **[Measles surges toward 10,000 US cases - AP News](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVEc3LWNHa1kwcmFBUXpvaHdqaXU5SURRb0x6Sk1VOTBaSEw2Qm1mRDVCMTNHOWxuTUZsNndyY3pZX0dPVlNfd0dtako2OTUwRkdFVVh4NERSWUpfSzYza09mWkYwcnF5akctVFZGMEM2M3AyOHBNT3h0WHBXYlVGZ0ppZ1NfT0JMRDkwWDF2OWMtcUhFcmpBZ1RVZw?oc=5)** _(Tue, 29 Dec 2026 22:16:00 GMT)_
+- **[Over-70s can still build strength with these five simple exercises, according to a personal trainer - Fit&Well](https://news.google.com/rss/articles/CBMijgFBVV95cUxObFNmLTFhTWhmblM3V016dTcwM2FHZWpoR3REYVdocFNrV00zYVZ4YTk0WTFHbk9VWXRNZ3RHMUZaZVhNTTVBamVZc244VXRsTF9vSkhVZl8xOGlsZ0hpdmZqTEZla3JZZHNGOF9qYW00YlRHM2VtaHRqNGpiOWV5cnFfcDBkSjFKY2xqOFJ3?oc=5)** _(Fri, 01 Jan 2027 06:00:00 GMT)_
+- **[Two-thirds of US states reporting high flu activity, CDC data shows - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbWRQZDlsbDcyMHhUaHJPN0Y2TTdmSXN4Uk1sRkFQVDhNRWxQbFpGa1drNUhGdlNlSko2RmN5bDNBUGlEeVc4NER4T2JNc2h5S1FJNUNKS21YRE5KaXBkeF96TEhKaUVjSF9mTDRkWXhIZEo5cUJBQTMtbm83X2VwYnNiN3R4ZGhCRHJOWGxaVVh5X1JzU1FpNGVR0gGfAUFVX3lxTFBVUFB2UlRwTDBnWWJCQUJQcHBVTWlzY1ZYZUJ2QW9ObUNUVDFJUGllZE9iSDduZWN1M2RQS3JvQlBjY0ZkZ1lIUHB6VUphYktEQllIVTlVNjZ6QnRXb01Nc2x0N1NBSjN2N083WFI2MjFjRmg5VkVYZmE4TGNtWHNWSDBBY3AzQVRrM0dJczVUZ0hlUHVULVNFQUNqN2FrVQ?oc=5)** _(Wed, 30 Dec 2026 16:32:04 GMT)_
+
+---
+
 ## Digest Date: 2027-01-01
 
 ### Source: MedPageToday.com - medical news for physicians
